@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:20:54Z",
+  "updated_at": "2026-12-01T04:31:04Z",
   "crypto": {
     "fear_greed": {
       "value": 12,
@@ -7,9 +7,94 @@
       "previous_value": 19,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 60439,
+        "change_24h": 0.36,
+        "market_cap": 1215876257530,
+        "volume_24h": 33655304103
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1697.2,
+        "change_24h": 1.51,
+        "market_cap": 207552514783,
+        "volume_24h": 12139091557
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 563.57,
+        "change_24h": 1.46,
+        "market_cap": 74124202019,
+        "volume_24h": 739187286
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.951854,
+        "change_24h": 1.05,
+        "market_cap": 60470672020,
+        "volume_24h": 1334643477
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 73.6,
+        "change_24h": 2.54,
+        "market_cap": 43620014424,
+        "volume_24h": 2476694480
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.060222,
+        "change_24h": 4.46,
+        "market_cap": 9453798395,
+        "volume_24h": 541345320
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 9.36,
+        "change_24h": 2.28,
+        "market_cap": 7183232095,
+        "volume_24h": 272860664
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.151164,
+        "change_24h": 4.58,
+        "market_cap": 5683176096,
+        "volume_24h": 249976674
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 6.66,
+        "change_24h": 3.56,
+        "market_cap": 2977049040,
+        "volume_24h": 168232969
+      }
+    ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+        "published": "Tue, 01 Dec 2026 04:24:06 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 0.333,
+        "color": "green"
+      },
       {
         "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
         "source": "CoinDesk",
@@ -26,19 +111,6 @@
         "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
         "published": "Mon, 30 Nov 2026 23:14:31 +0000",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-        "published": "Mon, 30 Nov 2026 20:38:01 +0000",
-        "assets": [
-          "BTC",
-          "ETH"
-        ],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
@@ -141,31 +213,38 @@
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": -0.056,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-        "volume_24h": 1608972,
+        "volume_24h": 1608806,
         "yes_price": 0.26,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111"
       },
       {
         "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "volume_24h": 160174,
+        "volume_24h": 160219,
         "yes_price": 0.1,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573"
       },
       {
         "title": "Will Bitcoin reach $61,000 on November 30?",
-        "volume_24h": 117935,
-        "yes_price": 0.05,
+        "volume_24h": 119441,
+        "yes_price": 0.07,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-61k-on-november-30-2026"
+      },
+      {
+        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+        "volume_24h": 107312,
+        "yes_price": 0.26,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-12pt50"
       },
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
@@ -175,25 +254,18 @@
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
       },
       {
-        "title": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-        "volume_24h": 96426,
-        "yes_price": 0.23,
+        "title": "AI lab announces Riemann Hypothesis solution in 2026?",
+        "volume_24h": 94140,
+        "yes_price": 0.49,
         "category": "crypto",
-        "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-12pt50"
+        "url": "https://polymarket.com/event/will-ai-solve-the-riemann-hypothesis-in-2026"
       },
       {
         "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
-        "volume_24h": 94282,
+        "volume_24h": 94115,
         "yes_price": 0.03,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343"
-      },
-      {
-        "title": "AI lab announces Riemann Hypothesis solution in 2026?",
-        "volume_24h": 92510,
-        "yes_price": 0.51,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/will-ai-solve-the-riemann-hypothesis-in-2026"
       },
       {
         "title": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
@@ -214,7 +286,7 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 7 bullish vs 3 bearish signals detected across crypto news data."
+      "summary": "Bullish: 8 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
@@ -240,51 +312,51 @@
       {
         "symbol": "WLFI",
         "name": "World Liberty Financial",
-        "rank": 100,
+        "rank": 104,
         "score": 0,
-        "change_24h": 11.1
-      },
-      {
-        "symbol": "EVAA",
-        "name": "EVAA Protocol",
-        "rank": 270,
-        "score": 1,
-        "change_24h": 15.04
+        "change_24h": 7.0
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
+        "score": 1,
+        "change_24h": 0.09
+      },
+      {
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "rank": 254,
         "score": 2,
-        "change_24h": 0.23
+        "change_24h": 21.56
       },
       {
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
         "rank": 125,
         "score": 3,
-        "change_24h": 4.82
+        "change_24h": 4.77
       },
       {
-        "symbol": "DRV",
-        "name": "Derive",
-        "rank": 105,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
         "score": 4,
-        "change_24h": 13.7
+        "change_24h": 1.35
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 58,
         "score": 5,
-        "change_24h": 3.1
+        "change_24h": 2.19
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
+        "symbol": "DRV",
+        "name": "Derive",
+        "rank": 105,
         "score": 6,
-        "change_24h": 1.55
+        "change_24h": 13.46
       }
     ]
   },
@@ -329,11 +401,6 @@
         "change_24h": -1.27
       },
       {
-        "symbol": "MSFT",
-        "price_usd": 487.2,
-        "change_24h": -1.15
-      },
-      {
         "symbol": "GOOGL",
         "price_usd": 295.16,
         "change_24h": 7.35
@@ -367,6 +434,16 @@
     "top_mentioned": [],
     "news": [
       {
+        "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video",
+        "published": "Tue, 01 Dec 2026 04:21:03 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
         "title": "Stocks Advance With Nasdaq Futures, Brent Climbs: Markets Wrap",
         "source": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
@@ -383,16 +460,6 @@
         "source": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
         "published": "Tue, 01 Dec 2026 00:02:18 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Tata Group Shares Rally After Parent Tata Sons Approves Listing",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-        "published": "Mon, 30 Nov 2026 10:46:06 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
@@ -527,28 +594,28 @@
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": -0.067,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-        "volume_24h": 1883557,
+        "volume_24h": 1836747,
         "yes_price": 0.02,
         "category": "finance",
         "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637"
       },
       {
         "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-        "volume_24h": 1447455,
+        "volume_24h": 1433333,
         "yes_price": 0.95,
         "category": "finance",
         "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636"
       },
       {
         "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-        "volume_24h": 1227443,
+        "volume_24h": 1228737,
         "yes_price": 0.02,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635"
@@ -562,14 +629,14 @@
       },
       {
         "title": "Will Chuck Schumer be the next Senate Majority Leader?",
-        "volume_24h": 158224,
-        "yes_price": 0.97,
+        "volume_24h": 158720,
+        "yes_price": 0.96,
         "category": "finance",
         "url": "https://polymarket.com/event/will-chuck-schumer-be-the-next-senate-majority-leader"
       },
       {
         "title": "Will Donald Trump be TIME Person of the Year 2026?",
-        "volume_24h": 156206,
+        "volume_24h": 155825,
         "yes_price": 0.06,
         "category": "finance",
         "url": "https://polymarket.com/event/will-donald-trump-be-time-person-of-the-year-2026"
@@ -600,7 +667,7 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 13 bullish vs 4 bearish signals detected across stock/finance news data."
+      "summary": "Bullish: 12 bullish vs 4 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
@@ -613,19 +680,19 @@
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
         "value": 104.35,
-        "change_24h": 0.33
+        "change_24h": 0.32
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3662.1,
-        "change_24h": 0.62
+        "value": 3657.4,
+        "change_24h": 0.49
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 83.69,
-        "change_24h": 0.73
+        "value": 83.55,
+        "change_24h": 0.57
       }
     ],
     "most_active": [
@@ -695,15 +762,15 @@
       "crypto": [
         {
           "keyword": "Bitcoin",
-          "interest_score": 55
+          "interest_score": 59
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 5
+          "interest_score": 6
         },
         {
           "keyword": "Solana",
-          "interest_score": 7
+          "interest_score": 5
         },
         {
           "keyword": "crypto",
