@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:11:01Z",
+  "updated_at": "2026-12-09T14:20:58Z",
   "crypto": {
     "fear_greed": {
       "value": 5,
@@ -7,7 +7,80 @@
       "previous_value": 7,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 49485,
+        "change_24h": 4.04,
+        "market_cap": 995776822324,
+        "volume_24h": 33773125443
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1475.89,
+        "change_24h": 2.02,
+        "market_cap": 180483100744,
+        "volume_24h": 11344926798
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 456.51,
+        "change_24h": 2.23,
+        "market_cap": 60035021404,
+        "volume_24h": 643394203
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.807988,
+        "change_24h": 0.98,
+        "market_cap": 51506510504,
+        "volume_24h": 1412507266
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 61.99,
+        "change_24h": 3.72,
+        "market_cap": 36812832290,
+        "volume_24h": 3181477015
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04952933,
+        "change_24h": 1.24,
+        "market_cap": 7780305031,
+        "volume_24h": 406317936
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.46,
+        "change_24h": -0.25,
+        "market_cap": 5717141845,
+        "volume_24h": 204815884
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.130041,
+        "change_24h": -0.34,
+        "market_cap": 4889195601,
+        "volume_24h": 213165571
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.8,
+        "change_24h": 1.02,
+        "market_cap": 2591922417,
+        "volume_24h": 135681362
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -59,6 +132,18 @@
         "color": "green"
       },
       {
+        "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 09 Dec 2026 13:30:00 +0000",
+        "assets": [
+          "ETH"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -67,16 +152,6 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "AI anxiety and housing costs push young US adults toward speculation",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 09 Dec 2026 12:59:48 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
       },
       {
         "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
@@ -111,6 +186,18 @@
         "color": "yellow"
       },
       {
+        "title": "Bitcoin miners have more than 6 GW of expansion plans caught in Texas grid uncertainty",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty/",
+        "published": "Wed, 09 Dec 2026 14:10:13 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -0.333,
+        "color": "red"
+      },
+      {
         "title": "Quantum Resistance: Why the Future of Mining Is About More Than Hashrate",
         "source": "CryptoSlate",
         "url": "https://cryptoslate.com/quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate/",
@@ -131,23 +218,10 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin/",
-        "published": "Wed, 09 Dec 2026 13:10:00 +0000",
-        "assets": [
-          "BTC",
-          "SOL"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": -0.083,
+      "score": 0.139,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -169,7 +243,7 @@
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
         "volume_24h": 207275,
-        "yes_price": 0.26,
+        "yes_price": 0.27,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
       },
@@ -197,7 +271,7 @@
       {
         "title": "Will Bitcoin reach $52,500 in December?",
         "volume_24h": 95240,
-        "yes_price": 0.71,
+        "yes_price": 0.69,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026"
       },
@@ -220,17 +294,17 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 8 bullish vs 5 bearish signals detected across crypto news data."
+      "summary": "Bullish: 9 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
       "active_threads": 145,
       "mentions": {
-        "BTC": 74,
+        "BTC": 75,
         "XRP": 11,
-        "ETH": 6
+        "BNB": 2
       },
-      "bullish_hits": 78,
+      "bullish_hits": 79,
       "bearish_hits": 54,
       "bullish_pct": 59,
       "top_coin": "BTC",
@@ -246,7 +320,7 @@
       {
         "symbol": "STRN",
         "name": "Saturn",
-        "rank": 600,
+        "rank": 571,
         "score": 0,
         "change_24h": 0
       },
@@ -255,42 +329,42 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 1,
-        "change_24h": 4.33
+        "change_24h": 4.41
       },
       {
         "symbol": "IOTX",
         "name": "IoTeX",
-        "rank": 375,
+        "rank": 380,
         "score": 2,
-        "change_24h": 170.25
-      },
-      {
-        "symbol": "TRUMP",
-        "name": "Official Trump",
-        "rank": 132,
-        "score": 3,
-        "change_24h": -1.83
+        "change_24h": 163.44
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
+        "score": 3,
+        "change_24h": 7.76
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 132,
         "score": 4,
-        "change_24h": 7.91
+        "change_24h": -1.6
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 104,
         "score": 5,
-        "change_24h": -13.1
+        "change_24h": -12.72
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
         "score": 6,
-        "change_24h": 4.0
+        "change_24h": 3.89
       }
     ]
   },
@@ -309,12 +383,12 @@
         "change_24h": 0.63
       },
       "vix": {
-        "value": 21.9,
-        "change_24h": 0.32
+        "value": 21.92,
+        "change_24h": 0.41
       }
     },
     "market_mood": {
-      "score": 0.228,
+      "score": 0.223,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -333,11 +407,6 @@
         "symbol": "AAPL",
         "price_usd": 354.05,
         "change_24h": 1.31
-      },
-      {
-        "symbol": "MSFT",
-        "price_usd": 476.88,
-        "change_24h": 3.99
       },
       {
         "symbol": "GOOGL",
@@ -373,34 +442,34 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "What to Expect From the Fed’s Rate Decision",
+        "title": "Fed Hikes Are All About Credibility, Says Citi’s Clark",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
-        "published": "Wed, 09 Dec 2026 14:01:57 GMT",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-hikes-are-all-about-credibility-says-citi-s-clark-video",
+        "published": "Wed, 09 Dec 2026 14:17:10 GMT",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Chinese VP Zheng Says He’s Ready to Strengthen Links With the UK",
+        "title": "Clima extremo leva agricultura gaúcha ao limite",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-vp-zheng-says-he-s-ready-to-strengthen-links-with-the-uk",
-        "published": "Wed, 09 Dec 2026 13:55:57 GMT",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-09/clima-extremo-leva-agricultura-gaucha-ao-limite-video",
+        "published": "Wed, 09 Dec 2026 14:11:29 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
-        "title": "Private Markets on Liquidity and Growth",
+        "title": "Latest Oil Market News and Analysis for Dec. 9",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-09/private-markets-on-liquidity-and-growth-video",
-        "published": "Wed, 09 Dec 2026 13:32:22 GMT",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+        "published": "Tue, 08 Dec 2026 23:05:14 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
@@ -433,6 +502,16 @@
         "color": "green"
       },
       {
+        "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 14:17:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
@@ -447,16 +526,6 @@
         "source": "MarketWatch",
         "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
         "published": "Wed, 09 Dec 2026 13:27:00 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 13:00:00 GMT",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
@@ -526,15 +595,15 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.056,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.322,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
         "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
         "volume_24h": 5350758,
-        "yes_price": 0.97,
+        "yes_price": 0.98,
         "category": "finance",
         "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636"
       },
@@ -562,7 +631,7 @@
       {
         "title": "Government shutdown by December 12?",
         "volume_24h": 96865,
-        "yes_price": 0.31,
+        "yes_price": 0.3,
         "category": "finance",
         "url": "https://polymarket.com/event/government-shutdown-by-december-12"
       },
@@ -592,32 +661,32 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 10 bullish vs 7 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 5 bullish vs 7 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
         "symbol": "^TNX",
         "name": "10Y Treasury Yield",
-        "value": 4.97,
-        "change_24h": -0.58
+        "value": 4.98,
+        "change_24h": -0.42
       },
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 104.59,
-        "change_24h": -0.15
+        "value": 104.64,
+        "change_24h": -0.1
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3804.1,
-        "change_24h": 0.18
+        "value": 3803.3,
+        "change_24h": 0.16
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 82.88,
-        "change_24h": 0.72
+        "value": 82.97,
+        "change_24h": 0.83
       }
     ],
     "most_active": [
@@ -687,19 +756,19 @@
       "crypto": [
         {
           "keyword": "Bitcoin",
-          "interest_score": 92
+          "interest_score": 81
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 10
+          "interest_score": 5
         },
         {
           "keyword": "Solana",
-          "interest_score": 6
+          "interest_score": 5
         },
         {
           "keyword": "crypto",
-          "interest_score": 18
+          "interest_score": 15
         }
       ]
     }
