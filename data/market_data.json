@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:40:59Z",
+  "updated_at": "2026-12-09T14:51:01Z",
   "crypto": {
     "fear_greed": {
       "value": 5,
@@ -7,7 +7,80 @@
       "previous_value": 7,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 50300,
+        "change_24h": 7.5,
+        "market_cap": 1012299106617,
+        "volume_24h": 35099830177
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1516.17,
+        "change_24h": 6.78,
+        "market_cap": 185422225065,
+        "volume_24h": 11692240123
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 463.98,
+        "change_24h": 5.1,
+        "market_cap": 61031891286,
+        "volume_24h": 657103385
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.82418,
+        "change_24h": 4.15,
+        "market_cap": 52511100510,
+        "volume_24h": 1388458301
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 62.86,
+        "change_24h": 6.34,
+        "market_cap": 37323030469,
+        "volume_24h": 3157104624
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.050525,
+        "change_24h": 4.58,
+        "market_cap": 7938935919,
+        "volume_24h": 421694294
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.62,
+        "change_24h": 3.49,
+        "market_cap": 5839834994,
+        "volume_24h": 212509694
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.13255,
+        "change_24h": 2.67,
+        "market_cap": 4985274087,
+        "volume_24h": 221789014
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.91,
+        "change_24h": 4.25,
+        "market_cap": 2643080984,
+        "volume_24h": 142063487
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -23,16 +96,16 @@
         "color": "red"
       },
       {
-        "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+        "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
         "source": "CoinDesk",
         "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
         "published": "Wed, 09 Dec 2026 13:02:02 +0000",
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 0.333,
+        "color": "green"
       },
       {
         "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
@@ -42,6 +115,16 @@
         "assets": [
           "BTC"
         ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Polymarket says funding commitments exceed target amid delay report",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 09 Dec 2026 14:41:15 +0000",
+        "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -65,18 +148,6 @@
         "published": "Wed, 09 Dec 2026 13:30:00 +0000",
         "assets": [
           "BTC"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-        "assets": [
-          "ETH"
         ],
         "sentiment": "Bullish",
         "score": 1.0,
@@ -115,6 +186,18 @@
         "color": "yellow"
       },
       {
+        "title": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
+        "published": "Wed, 09 Dec 2026 14:40:04 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Bitcoin miners have more than 6 GW of expansion plans caught in Texas grid uncertainty",
         "source": "CryptoSlate",
         "url": "https://cryptoslate.com/bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty/",
@@ -135,22 +218,10 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Ethereum Foundation enters ‘war mode’ to deliver quantum-resistant transactions by Q1 2027",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
-        "published": "Wed, 09 Dec 2026 13:40:57 +0000",
-        "assets": [
-          "ETH"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": 0.139,
+      "score": 0.083,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -200,14 +271,14 @@
       {
         "title": "Will Bitcoin reach $52,500 in December?",
         "volume_24h": 95243,
-        "yes_price": 0.74,
+        "yes_price": 0.79,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026"
       },
       {
         "title": "Will the price of Bitcoin be above $52,000 on December 9?",
         "volume_24h": 92249,
-        "yes_price": 0.06,
+        "yes_price": 0.1,
         "category": "crypto",
         "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-9-2026"
       }
@@ -223,19 +294,19 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 9 bullish vs 4 bearish signals detected across crypto news data."
+      "summary": "Bullish: 10 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
-      "thread_count": 201,
-      "active_threads": 144,
+      "thread_count": 200,
+      "active_threads": 142,
       "mentions": {
         "BTC": 75,
         "XRP": 10,
         "DOGE": 1
       },
       "bullish_hits": 79,
-      "bearish_hits": 58,
-      "bullish_pct": 58,
+      "bearish_hits": 54,
+      "bullish_pct": 59,
       "top_coin": "BTC",
       "top_posts": [
         "/gme/ - dawn of war ii edition &gt;basic information &gt;gme.cac site redacted due to aids https://finra-markets.morning",
@@ -249,7 +320,7 @@
       {
         "symbol": "STRN",
         "name": "Saturn",
-        "rank": 598,
+        "rank": 595,
         "score": 0,
         "change_24h": 0
       },
@@ -258,123 +329,143 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 1,
-        "change_24h": 4.28
+        "change_24h": 5.34
       },
       {
         "symbol": "IOTX",
         "name": "IoTeX",
-        "rank": 365,
+        "rank": 375,
         "score": 2,
-        "change_24h": 177.58
+        "change_24h": 173.74
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
         "score": 3,
-        "change_24h": 7.34
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "score": 4,
-        "change_24h": 3.38
+        "change_24h": 7.09
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 106,
+        "score": 4,
+        "change_24h": -15.34
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
         "score": 5,
-        "change_24h": -15.55
+        "change_24h": 3.73
       },
       {
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
-        "rank": 138,
+        "rank": 139,
         "score": 6,
-        "change_24h": -1.41
+        "change_24h": -0.88
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7261.67,
-        "change_24h": 0.06
+        "value": 7279.02,
+        "change_24h": 0.3
       },
       "nasdaq": {
-        "value": 24053.0,
-        "change_24h": 0.11
+        "value": 24077.78,
+        "change_24h": 0.22
       },
       "dow": {
-        "value": 50734.33,
-        "change_24h": -0.01
+        "value": 50950.69,
+        "change_24h": 0.42
       },
       "vix": {
-        "value": 21.89,
-        "change_24h": 0.27
+        "value": 21.49,
+        "change_24h": -1.56
       }
     },
     "market_mood": {
-      "score": 0.006,
+      "score": -0.25,
       "label": "Neutral",
       "color": "yellow"
     },
     "prices": [
       {
         "symbol": "NVDA",
-        "price_usd": 133.05,
-        "change_24h": 2.46
+        "price_usd": 131.73,
+        "change_24h": 1.44
       },
       {
         "symbol": "TSLA",
-        "price_usd": 359.72,
-        "change_24h": -1.37
+        "price_usd": 360.07,
+        "change_24h": -1.27
       },
       {
         "symbol": "AAPL",
-        "price_usd": 351.86,
-        "change_24h": -0.62
+        "price_usd": 352.07,
+        "change_24h": -0.56
       },
       {
         "symbol": "MSFT",
-        "price_usd": 465.88,
+        "price_usd": 465.85,
         "change_24h": -2.31
       },
       {
         "symbol": "GOOGL",
-        "price_usd": 284.14,
-        "change_24h": -0.14
+        "price_usd": 284.46,
+        "change_24h": -0.03
       },
       {
         "symbol": "AMZN",
-        "price_usd": 259.74,
-        "change_24h": 0.12
+        "price_usd": 259.36,
+        "change_24h": -0.03
       },
       {
         "symbol": "META",
-        "price_usd": 657.34,
-        "change_24h": -0.5
+        "price_usd": 658.63,
+        "change_24h": -0.3
       },
       {
         "symbol": "AMD",
-        "price_usd": 424.06,
-        "change_24h": 1.22
+        "price_usd": 423.16,
+        "change_24h": 1.0
       },
       {
         "symbol": "PLTR",
-        "price_usd": 185.3,
-        "change_24h": 0.48
+        "price_usd": 187.13,
+        "change_24h": 1.47
       },
       {
         "symbol": "COIN",
-        "price_usd": 106.64,
-        "change_24h": 8.08
+        "price_usd": 108.83,
+        "change_24h": 10.3
       }
     ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Bank of Canada Hikes to 2.75%, Sees Neutral Stance Appropriate",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+        "published": "Wed, 09 Dec 2026 14:45:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Wheat Falls to Nine-Month Low as Dollar Strength Hurts Demand",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
+        "published": "Wed, 09 Dec 2026 04:24:38 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
       {
         "title": "EU Set to Keep Brazilian Poultry Import Ban After Vote Fails",
         "source": "Bloomberg",
@@ -386,28 +477,6 @@
         "color": "red"
       },
       {
-        "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-        "published": "Tue, 08 Dec 2026 22:08:46 GMT",
-        "assets": [
-          "NVDA"
-        ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Denmark’s Creative Bond Strategy Set to Save $490 Million a Year",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year",
-        "published": "Wed, 09 Dec 2026 14:19:49 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
         "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
@@ -415,6 +484,16 @@
         "assets": [],
         "sentiment": "Bearish",
         "score": -0.333,
+        "color": "red"
+      },
+      {
+        "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+        "published": "Wed, 09 Dec 2026 14:37:50 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -428,40 +507,32 @@
         "color": "yellow"
       },
       {
-        "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-        "published": "Wed, 09 Dec 2026 14:24:02 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+        "title": "Has inflation peaked? This bond giant says yes.",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 14:30:00 GMT",
+        "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 14:41:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
       },
       {
-        "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+        "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 14:23:00 GMT",
-        "assets": [],
+        "url": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 14:41:00 GMT",
+        "assets": [
+          "NVDA"
+        ],
         "sentiment": "Bearish",
-        "score": -0.5,
+        "score": -0.333,
         "color": "red"
       },
       {
-        "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+        "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-        "published": "Wed, 09 Dec 2026 14:17:00 GMT",
+        "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 14:30:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
@@ -533,7 +604,7 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.389,
+      "score": -0.711,
       "label": "Bearish",
       "color": "red"
     },
@@ -548,7 +619,7 @@
       {
         "title": "Will David Lisnard win the 2027 French presidential election?",
         "volume_24h": 149794,
-        "yes_price": 0.38,
+        "yes_price": 0.39,
         "category": "finance",
         "url": "https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election"
       },
@@ -562,7 +633,7 @@
       {
         "title": "Government shutdown by December 12?",
         "volume_24h": 100332,
-        "yes_price": 0.29,
+        "yes_price": 0.3,
         "category": "finance",
         "url": "https://polymarket.com/event/government-shutdown-by-december-12"
       },
@@ -591,95 +662,95 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 7 bullish vs 10 bearish signals detected across stock/finance news data."
+      "outlook": "Bearish",
+      "summary": "Bearish: 2 bullish vs 16 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
         "symbol": "^TNX",
         "name": "10Y Treasury Yield",
-        "value": 4.97,
-        "change_24h": -0.62
+        "value": 4.98,
+        "change_24h": -0.42
       },
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 104.59,
-        "change_24h": -0.14
+        "value": 104.61,
+        "change_24h": -0.12
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3813.5,
-        "change_24h": 0.43
+        "value": 3809.5,
+        "change_24h": 0.33
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 82.84,
-        "change_24h": 0.67
+        "value": 83.31,
+        "change_24h": 1.24
       }
     ],
     "most_active": [
       {
         "symbol": "NVDA",
-        "volume": 46196816,
-        "price_usd": 132.97,
-        "change_24h": 2.39
+        "volume": 56312360,
+        "price_usd": 131.68,
+        "change_24h": 1.41
       },
       {
         "symbol": "GOOGL",
-        "volume": 5209685,
-        "price_usd": 284.21,
-        "change_24h": -0.12
+        "volume": 5888512,
+        "price_usd": 284.46,
+        "change_24h": -0.03
       },
       {
         "symbol": "QQQ",
-        "volume": 4138307,
-        "price_usd": 651.55,
-        "change_24h": 0.28
+        "volume": 5185254,
+        "price_usd": 652.45,
+        "change_24h": 0.42
       },
       {
         "symbol": "TSLA",
-        "volume": 3164555,
-        "price_usd": 359.66,
-        "change_24h": -1.38
-      },
-      {
-        "symbol": "AAPL",
-        "volume": 2520588,
-        "price_usd": 351.9,
-        "change_24h": -0.61
-      },
-      {
-        "symbol": "MSFT",
-        "volume": 2506320,
-        "price_usd": 465.84,
-        "change_24h": -2.32
+        "volume": 4301462,
+        "price_usd": 360.04,
+        "change_24h": -1.28
       },
       {
         "symbol": "SPY",
-        "volume": 2441460,
-        "price_usd": 724.94,
-        "change_24h": 0.08
-      },
-      {
-        "symbol": "AMD",
-        "volume": 2395113,
-        "price_usd": 424.0,
-        "change_24h": 1.2
-      },
-      {
-        "symbol": "AMZN",
-        "volume": 2202424,
-        "price_usd": 259.72,
-        "change_24h": 0.11
+        "volume": 3502317,
+        "price_usd": 726.6,
+        "change_24h": 0.31
       },
       {
         "symbol": "COIN",
-        "volume": 2151859,
-        "price_usd": 106.65,
-        "change_24h": 8.09
+        "volume": 3250107,
+        "price_usd": 108.85,
+        "change_24h": 10.32
+      },
+      {
+        "symbol": "MSFT",
+        "volume": 3202591,
+        "price_usd": 465.95,
+        "change_24h": -2.29
+      },
+      {
+        "symbol": "AAPL",
+        "volume": 3172421,
+        "price_usd": 352.07,
+        "change_24h": -0.56
+      },
+      {
+        "symbol": "AMD",
+        "volume": 3128298,
+        "price_usd": 423.2,
+        "change_24h": 1.01
+      },
+      {
+        "symbol": "BAC",
+        "volume": 2985823,
+        "price_usd": 46.9,
+        "change_24h": 0.76
       }
     ],
     "google_trends": {
@@ -691,15 +762,15 @@
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 5
+          "interest_score": 6
         },
         {
           "keyword": "Solana",
-          "interest_score": 5
+          "interest_score": 4
         },
         {
           "keyword": "crypto",
-          "interest_score": 21
+          "interest_score": 17
         }
       ]
     }
@@ -709,15 +780,15 @@
       "symbol": "BKHY",
       "name": "BlackRock High Yield Bond",
       "type": "Bond Income",
-      "price_usd": 45.2,
-      "change_1d": 0.2,
-      "change_1w": 0.26,
-      "change_1m": -1.38,
+      "price_usd": 45.11,
+      "change_1d": -0.0,
+      "change_1w": 0.06,
+      "change_1m": -1.57,
       "high_3m": 46.63,
       "low_3m": 45.03,
       "week52_high": 48.53,
       "week52_low": 44.9,
-      "rsi": 43.2,
+      "rsi": 37.8,
       "div_yield": 7.62,
       "last_div": null,
       "outlook": {
@@ -731,9 +802,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 43.2 — Below neutral, mild downward pressure ↓",
-          "5-day momentum +0.3% — consolidating sideways →",
-          "1-month return -1.4% — range-bound"
+          "RSI 37.8 — Below neutral, mild downward pressure ↓",
+          "5-day momentum +0.1% — consolidating sideways →",
+          "1-month return -1.6% — range-bound"
         ]
       }
     },
@@ -741,15 +812,15 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 39.04,
-      "change_1d": 0.0,
-      "change_1w": -0.18,
-      "change_1m": -3.97,
+      "price_usd": 39.08,
+      "change_1d": 0.1,
+      "change_1w": -0.08,
+      "change_1m": -3.87,
       "high_3m": 41.27,
       "low_3m": 37.52,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 44.0,
+      "rsi": 44.5,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
@@ -763,9 +834,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 44.0 — Below neutral, mild downward pressure ↓",
-          "5-day momentum -0.2% — consolidating sideways →",
-          "1-month return -4.0% — sustained downtrend ↓"
+          "RSI 44.5 — Below neutral, mild downward pressure ↓",
+          "5-day momentum -0.1% — consolidating sideways →",
+          "1-month return -3.9% — sustained downtrend ↓"
         ]
       }
     },
@@ -773,15 +844,15 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 53.54,
-      "change_1d": 0.28,
-      "change_1w": -1.84,
-      "change_1m": -4.57,
+      "price_usd": 53.61,
+      "change_1d": 0.41,
+      "change_1w": -1.71,
+      "change_1m": -4.44,
       "high_3m": 60.7,
       "low_3m": 50.84,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 45.7,
+      "rsi": 46.0,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
@@ -795,9 +866,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 45.7 — In neutral range (45–55)",
-          "5-day momentum -1.8% — short-term selling pressure ↓",
-          "1-month return -4.6% — sustained downtrend ↓"
+          "RSI 46.0 — In neutral range (45–55)",
+          "5-day momentum -1.7% — short-term selling pressure ↓",
+          "1-month return -4.4% — sustained downtrend ↓"
         ]
       }
     },
@@ -805,31 +876,31 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 35.24,
-      "change_1d": -0.93,
-      "change_1w": -1.01,
-      "change_1m": -1.15,
+      "price_usd": 35.4,
+      "change_1d": -0.48,
+      "change_1w": -0.56,
+      "change_1m": -0.7,
       "high_3m": 36.21,
       "low_3m": 32.53,
       "week52_high": 36.38,
       "week52_low": 27.21,
-      "rsi": 56.9,
+      "rsi": 59.4,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
-        "label": "Mild Bullish",
+        "label": "Bullish",
         "color": "green",
-        "score": 1,
-        "bull_count": 2,
-        "bear_count": 1,
+        "score": 3,
+        "bull_count": 3,
+        "bear_count": 0,
         "total": 5,
-        "confidence": "Low",
+        "confidence": "Medium",
         "reasons": [
-          "Price below 20-day moving average ↓",
+          "Price above 20-day moving average ↑",
           "Short-term trend above long-term (bullish cross) ↑",
-          "RSI 56.9 — Above neutral, mild upward momentum ↑",
-          "5-day momentum -1.0% — consolidating sideways →",
-          "1-month return -1.1% — range-bound"
+          "RSI 59.4 — Above neutral, mild upward momentum ↑",
+          "5-day momentum -0.6% — consolidating sideways →",
+          "1-month return -0.7% — range-bound"
         ]
       }
     },
@@ -837,15 +908,15 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 268.31,
-      "change_1d": 0.29,
-      "change_1w": -2.2,
-      "change_1m": -4.01,
+      "price_usd": 268.65,
+      "change_1d": 0.42,
+      "change_1w": -2.08,
+      "change_1m": -3.89,
       "high_3m": 312.76,
       "low_3m": 251.23,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 47.9,
+      "rsi": 48.1,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
@@ -859,9 +930,9 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 47.9 — In neutral range (45–55)",
-          "5-day momentum -2.2% — short-term selling pressure ↓",
-          "1-month return -4.0% — sustained downtrend ↓"
+          "RSI 48.1 — In neutral range (45–55)",
+          "5-day momentum -2.1% — short-term selling pressure ↓",
+          "1-month return -3.9% — sustained downtrend ↓"
         ]
       }
     }
