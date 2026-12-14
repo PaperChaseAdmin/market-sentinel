@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:50:53Z",
+  "updated_at": "2026-12-14T12:01:09Z",
   "crypto": {
     "fear_greed": {
       "value": 6,
@@ -7,7 +7,80 @@
       "previous_value": 7,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 46881,
+        "change_24h": -1.58,
+        "market_cap": 943337157149,
+        "volume_24h": 18856939759
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1453.1,
+        "change_24h": -1.35,
+        "market_cap": 177711242862,
+        "volume_24h": 7468534275
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 445.73,
+        "change_24h": -1.01,
+        "market_cap": 58610795149,
+        "volume_24h": 402444345
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.775938,
+        "change_24h": -0.71,
+        "market_cap": 49463668342,
+        "volume_24h": 811189347
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 57.19,
+        "change_24h": -0.38,
+        "market_cap": 33991201686,
+        "volume_24h": 1714787795
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04727378,
+        "change_24h": -1.57,
+        "market_cap": 7427765574,
+        "volume_24h": 324840843
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.17,
+        "change_24h": -0.54,
+        "market_cap": 5496312615,
+        "volume_24h": 105073886
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.123392,
+        "change_24h": -0.17,
+        "market_cap": 4640400310,
+        "volume_24h": 129571002
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.69,
+        "change_24h": -2.45,
+        "market_cap": 2541999911,
+        "volume_24h": 99871569
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -47,6 +120,16 @@
         "color": "red"
       },
       {
+        "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 14 Dec 2026 11:49:54 +0000",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
         "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -65,18 +148,6 @@
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 14 Dec 2026 08:13:59 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       },
       {
         "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
@@ -148,7 +219,7 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.167,
+      "score": -0.083,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -169,8 +240,8 @@
       },
       {
         "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "volume_24h": 55888,
-        "yes_price": 0.73,
+        "volume_24h": 55902,
+        "yes_price": 0.72,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-from-december-9"
       },
@@ -182,18 +253,18 @@
         "url": "https://polymarket.com/event/b300-average-rental-price-in-december-2026-above-11pt50"
       },
       {
+        "title": "Will the price of Bitcoin be above $46,000 on December 14?",
+        "volume_24h": 53932,
+        "yes_price": 0.81,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-14-2026"
+      },
+      {
         "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
         "volume_24h": 53472,
         "yes_price": 0.05,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237"
-      },
-      {
-        "title": "Will the price of Bitcoin be above $46,000 on December 14?",
-        "volume_24h": 53185,
-        "yes_price": 0.81,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-14-2026"
       },
       {
         "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
@@ -204,7 +275,7 @@
       },
       {
         "title": "Ethereum Up or Down on December 14?",
-        "volume_24h": 51095,
+        "volume_24h": 51336,
         "yes_price": 0.28,
         "category": "crypto",
         "url": "https://polymarket.com/event/eth-updown-1d-1797181200"
@@ -220,8 +291,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: 3 bullish vs 5 bearish signals detected across crypto news data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 4 bullish vs 5 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 199,
@@ -249,49 +320,49 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 0,
-        "change_24h": -1.7
+        "change_24h": -1.75
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 43,
         "score": 1,
-        "change_24h": 1.72
+        "change_24h": 1.19
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
         "rank": 79,
         "score": 2,
-        "change_24h": 4.75
-      },
-      {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 140,
-        "score": 3,
-        "change_24h": -0.71
+        "change_24h": 2.7
       },
       {
         "symbol": "WLFI",
         "name": "World Liberty Financial",
         "rank": 150,
-        "score": 4,
-        "change_24h": 5.9
+        "score": 3,
+        "change_24h": 6.5
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "rank": 49,
-        "score": 5,
-        "change_24h": -0.6
+        "score": 4,
+        "change_24h": -0.57
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
+        "score": 5,
+        "change_24h": -1.16
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 141,
         "score": 6,
-        "change_24h": -1.02
+        "change_24h": -1.11
       }
     ]
   },
@@ -310,12 +381,12 @@
         "change_24h": -0.31
       },
       "vix": {
-        "value": 23.34,
-        "change_24h": 0.39
+        "value": 23.26,
+        "change_24h": 0.04
       }
     },
     "market_mood": {
-      "score": 0.113,
+      "score": 0.131,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -334,6 +405,11 @@
         "symbol": "AAPL",
         "price_usd": 338.65,
         "change_24h": -0.81
+      },
+      {
+        "symbol": "MSFT",
+        "price_usd": 439.91,
+        "change_24h": -0.38
       },
       {
         "symbol": "GOOGL",
@@ -419,16 +495,24 @@
         "color": "green"
       },
       {
-        "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+        "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-        "published": "Mon, 14 Dec 2026 06:41:02 GMT",
-        "assets": [
-          "META"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+        "published": "Mon, 14 Dec 2026 11:57:02 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 11:57:00 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
         "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
@@ -446,18 +530,6 @@
         "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
         "published": "Mon, 14 Dec 2026 11:15:00 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
-        "published": "Mon, 14 Dec 2026 11:15:00 GMT",
-        "assets": [
-          "NVDA"
-        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -526,7 +598,7 @@
       }
     ],
     "news_sentiment": {
-      "score": 0.0,
+      "score": 0.133,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -540,7 +612,7 @@
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 157123,
+        "volume_24h": 157062,
         "yes_price": 0.21,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
@@ -554,7 +626,7 @@
       },
       {
         "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 146577,
+        "volume_24h": 146475,
         "yes_price": 0.91,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415"
@@ -568,22 +640,22 @@
       },
       {
         "title": "Will David Lisnard win the 2027 French presidential election?",
-        "volume_24h": 113274,
+        "volume_24h": 101837,
         "yes_price": 0.36,
         "category": "finance",
         "url": "https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election"
       },
       {
         "title": "Iran full airspace closure by December 15, 2026?",
-        "volume_24h": 90210,
+        "volume_24h": 89932,
         "yes_price": 0.27,
         "category": "finance",
         "url": "https://polymarket.com/event/iran-full-airspace-closure-by-december-15-2026"
       },
       {
         "title": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-        "volume_24h": 88617,
-        "yes_price": 0.86,
+        "volume_24h": 88703,
+        "yes_price": 0.85,
         "category": "finance",
         "url": "https://polymarket.com/event/will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party"
       }
@@ -599,7 +671,7 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 5 bullish vs 0 bearish signals detected across stock/finance news data."
+      "summary": "Bullish: 7 bullish vs 0 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
@@ -611,20 +683,20 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 105.77,
-        "change_24h": 0.25
+        "value": 105.82,
+        "change_24h": 0.3
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3710.5,
-        "change_24h": -0.89
+        "value": 3711.3,
+        "change_24h": -0.87
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 78.39,
-        "change_24h": 1.54
+        "value": 78.12,
+        "change_24h": 1.19
       }
     ],
     "most_active": [
@@ -691,24 +763,7 @@
     ],
     "google_trends": {
       "stocks": [],
-      "crypto": [
-        {
-          "keyword": "Bitcoin",
-          "interest_score": 69
-        },
-        {
-          "keyword": "Ethereum",
-          "interest_score": 5
-        },
-        {
-          "keyword": "Solana",
-          "interest_score": 6
-        },
-        {
-          "keyword": "crypto",
-          "interest_score": 13
-        }
-      ]
+      "crypto": []
     }
   },
   "portfolio": [
