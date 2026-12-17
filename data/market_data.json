@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:21:11Z",
+  "updated_at": "2026-12-17T12:30:54Z",
   "crypto": {
     "fear_greed": {
       "value": 8,
@@ -7,9 +7,94 @@
       "previous_value": 6,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 45762,
+        "change_24h": 3.79,
+        "market_cap": 920926931739,
+        "volume_24h": 34408033376
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1440.97,
+        "change_24h": 5.05,
+        "market_cap": 176247523417,
+        "volume_24h": 12056541713
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 436.25,
+        "change_24h": 2.1,
+        "market_cap": 57370073178,
+        "volume_24h": 512030956
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.766127,
+        "change_24h": 4.2,
+        "market_cap": 48838012808,
+        "volume_24h": 1167429399
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 56.98,
+        "change_24h": 3.07,
+        "market_cap": 33942796726,
+        "volume_24h": 2278901006
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04606717,
+        "change_24h": 5.67,
+        "market_cap": 7240988649,
+        "volume_24h": 383458683
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.48,
+        "change_24h": 8.19,
+        "market_cap": 5739168554,
+        "volume_24h": 208103766
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.129789,
+        "change_24h": 8.33,
+        "market_cap": 4881297671,
+        "volume_24h": 281898393
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.94,
+        "change_24h": 6.64,
+        "market_cap": 2656499590,
+        "volume_24h": 137203954
+      }
+    ],
     "top_mentioned": [],
     "news": [
+      {
+        "title": "Bitcoin's scariest signal is here and it has a bullish history",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+        "published": "Thu, 17 Dec 2026 12:22:17 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
       {
         "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
         "source": "CoinDesk",
@@ -33,16 +118,6 @@
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Major privacy coin debuts quantum defenses on its mainnet",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-        "published": "Thu, 17 Dec 2026 05:19:56 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
       },
       {
         "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
@@ -109,6 +184,18 @@
         "color": "green"
       },
       {
+        "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
+        "published": "Thu, 17 Dec 2026 12:25:46 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
         "source": "CryptoSlate",
         "url": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/",
@@ -127,18 +214,6 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
-        "published": "Thu, 17 Dec 2026 08:10:45 +0000",
-        "assets": [
-          "ADA"
-        ],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
       }
     ],
     "news_sentiment": {
@@ -149,21 +224,21 @@
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "volume_24h": 307076,
+        "volume_24h": 223788,
         "yes_price": 0.04,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237"
       },
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 192168,
+        "volume_24h": 186945,
         "yes_price": 0.31,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
       },
       {
         "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-        "volume_24h": 180067,
+        "volume_24h": 180661,
         "yes_price": 0.1,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643"
@@ -177,31 +252,31 @@
       },
       {
         "title": "Will Bitcoin dip to $35,000 in December?",
-        "volume_24h": 144792,
+        "volume_24h": 146442,
         "yes_price": 0.12,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026"
       },
       {
         "title": "Will Bitcoin dip to $42,500 in December?",
-        "volume_24h": 102707,
-        "yes_price": 0.57,
+        "volume_24h": 102525,
+        "yes_price": 0.56,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5"
       },
       {
-        "title": "Will the price of Bitcoin be above $48,000 on December 17?",
-        "volume_24h": 101594,
-        "yes_price": 0.02,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-17-2026"
-      },
-      {
         "title": "Will Bitcoin dip to $40,000 in December?",
-        "volume_24h": 101248,
+        "volume_24h": 101204,
         "yes_price": 0.31,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026"
+      },
+      {
+        "title": "Will the price of Bitcoin be above $48,000 on December 17?",
+        "volume_24h": 99382,
+        "yes_price": 0.02,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-17-2026"
       }
     ],
     "polymarket_summary": {
@@ -214,26 +289,26 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Bitcoin reclaiming $45,000 and Zcash activating quantum-resistant payments signal growth. However, sentiment is dampened by the EU's 22nd Russia sanctions package targeting crypto firms and reports of Chinese researchers using OpenAI to attack Bitcoin's cryptography. While tech rallies support the market, concerns over security vulnerabilities and regulatory pressure create a conflicting outlook."
+      "outlook": "Bullish",
+      "summary": "Bullish: 7 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 136,
+      "active_threads": 135,
       "mentions": {
         "BTC": 45,
         "XRP": 5,
         "ETH": 1
       },
-      "bullish_hits": 82,
-      "bearish_hits": 48,
-      "bullish_pct": 63,
+      "bullish_hits": 83,
+      "bearish_hits": 45,
+      "bullish_pct": 65,
       "top_coin": "BTC",
       "top_posts": [
         "/smg/ - stock market general our queen edition &gt;educational sites: https://www.investopedia.com &gt;financial tv stre",
         "/smg/ - stock market general commander in chief edition &gt;educational sites: https://www.investopedia.com &gt;financia",
-        "/smg/ - stock market general keep spinning edition &gt;educational sites: https://www.investopedia.com &gt;financial tv ",
         "/smg/ - stock market general closedai edition &gt;educational sites: https://www.investopedia.com &gt;financial tv strea",
+        "/smg/ - stock market general keep spinning edition &gt;educational sites: https://www.investopedia.com &gt;financial tv ",
         "/smg/ - stock market general ching chang chong edition &gt;educational sites: https://www.investopedia.com &gt;financial"
       ]
     },
@@ -243,49 +318,49 @@
         "name": "Bitcoin",
         "rank": 1,
         "score": 0,
-        "change_24h": 3.88
+        "change_24h": 4.06
       },
       {
         "symbol": "NOT",
         "name": "Notcoin",
-        "rank": 471,
+        "rank": 466,
         "score": 1,
-        "change_24h": 54.07
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "rank": 6,
-        "score": 2,
-        "change_24h": 4.09
-      },
-      {
-        "symbol": "GEN",
-        "name": "GenLayer",
-        "rank": 702,
-        "score": 3,
-        "change_24h": -6.09
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "score": 4,
-        "change_24h": 3.34
+        "change_24h": 59.42
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 42,
-        "score": 5,
-        "change_24h": 6.48
+        "score": 2,
+        "change_24h": 6.75
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "rank": 49,
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 708,
+        "score": 3,
+        "change_24h": -1.12
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "rank": 6,
+        "score": 4,
+        "change_24h": 4.57
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 55,
+        "score": 5,
+        "change_24h": 6.9
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
         "score": 6,
-        "change_24h": 14.24
+        "change_24h": 3.2
       }
     ]
   },
@@ -304,8 +379,8 @@
         "change_24h": 0.43
       },
       "vix": {
-        "value": 22.02,
-        "change_24h": -7.36
+        "value": 21.96,
+        "change_24h": -7.61
       }
     },
     "market_mood": {
@@ -328,6 +403,11 @@
         "symbol": "AAPL",
         "price_usd": 326.57,
         "change_24h": -0.34
+      },
+      {
+        "symbol": "MSFT",
+        "price_usd": 422.29,
+        "change_24h": 0.0
       },
       {
         "symbol": "GOOGL",
@@ -487,40 +567,42 @@
         "color": "red"
       },
       {
-        "title": "If the states beat prediction markets, everyone loses",
+        "title": "A physician founder and former FDA commissioner on who should regulate AI that treats patients",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/17/prediction-markets-supreme-court-states-kalshi-cftc-sports-event-contracts/",
-        "published": "Thu, 17 Dec 2026 11:30:00 +0000",
+        "url": "https://fortune.com/2026/12/17/ai-doctor-fallacy-medical-boards-fda-califf-vakili/",
+        "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Is Nvidia shielding executives from its recent stock price decline with one-time equity grants?",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/17/nvidia-one-time-equity-grants-rsu-executives-stock-decline/",
+        "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+        "assets": [
+          "NVDA"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Current price of oil as of December 17, 2026",
+        "source": "Fortune",
+        "url": "https://fortune.com/article/price-of-oil-12-17-2026/",
+        "published": "Thu, 17 Dec 2026 12:00:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Inside VC Long Journey’s bet on the “magically weird”",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/17/inside-vc-long-journeys-bet-on-the-magically-weird/",
-        "published": "Thu, 17 Dec 2026 11:04:13 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Late signs of a Santa Rally? What history says about a ‘death cross’ in stocks during a rate-hiking cycle and a yield curve inversion",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/17/stocks-santa-rally-death-cross-rate-hike-cycle-yield-curve-inversion/",
-        "published": "Thu, 17 Dec 2026 10:34:39 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.6,
-        "color": "green"
       }
     ],
     "news_sentiment": {
-      "score": -0.08,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.32,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
@@ -539,7 +621,7 @@
       },
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 168838,
+        "volume_24h": 168938,
         "yes_price": 0.79,
         "category": "finance",
         "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
@@ -560,7 +642,7 @@
       },
       {
         "title": "Will Google have the best AI model at the end of December 2026?",
-        "volume_24h": 136885,
+        "volume_24h": 136689,
         "yes_price": 0.14,
         "category": "finance",
         "url": "https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026"
@@ -574,7 +656,7 @@
       },
       {
         "title": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-        "volume_24h": 70922,
+        "volume_24h": 71072,
         "yes_price": 0.1,
         "category": "finance",
         "url": "https://polymarket.com/event/will-jean-luc-mlenchon-win-the-2027-french-presidential-election"
@@ -603,20 +685,20 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 106.36,
-        "change_24h": -0.25
+        "value": 106.33,
+        "change_24h": -0.27
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3699.3,
-        "change_24h": 1.66
+        "value": 3703.0,
+        "change_24h": 1.76
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 79.97,
-        "change_24h": 2.08
+        "value": 79.98,
+        "change_24h": 2.09
       }
     ],
     "most_active": [
@@ -686,7 +768,7 @@
       "crypto": [
         {
           "keyword": "Bitcoin",
-          "interest_score": 51
+          "interest_score": 52
         },
         {
           "keyword": "Ethereum",
@@ -694,11 +776,11 @@
         },
         {
           "keyword": "Solana",
-          "interest_score": 3
+          "interest_score": 4
         },
         {
           "keyword": "crypto",
-          "interest_score": 10
+          "interest_score": 11
         }
       ]
     }
