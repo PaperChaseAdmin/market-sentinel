@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:41:15Z",
+  "updated_at": "2026-12-18T18:50:57Z",
   "crypto": {
     "fear_greed": {
       "value": 10,
@@ -7,7 +7,80 @@
       "previous_value": 8,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 45833,
+        "change_24h": -0.7,
+        "market_cap": 922355734341,
+        "volume_24h": 28256492808
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1504.23,
+        "change_24h": 1.06,
+        "market_cap": 183989347407,
+        "volume_24h": 11140138256
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 444.36,
+        "change_24h": -0.03,
+        "market_cap": 58437435228,
+        "volume_24h": 412211191
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.772305,
+        "change_24h": -0.54,
+        "market_cap": 49231830805,
+        "volume_24h": 1634346582
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 57.81,
+        "change_24h": -0.29,
+        "market_cap": 34435344109,
+        "volume_24h": 2745350648
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04755195,
+        "change_24h": 0.31,
+        "market_cap": 7475383442,
+        "volume_24h": 449203145
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.77,
+        "change_24h": 2.0,
+        "market_cap": 5955517774,
+        "volume_24h": 186840588
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.130241,
+        "change_24h": 0.3,
+        "market_cap": 4898284344,
+        "volume_24h": 208989478
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 6.02,
+        "change_24h": -0.45,
+        "market_cap": 2692757657,
+        "volume_24h": 141381080
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -109,6 +182,18 @@
         "color": "red"
       },
       {
+        "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+        "published": "Fri, 18 Dec 2026 18:40:46 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -0.333,
+        "color": "red"
+      },
+      {
         "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
         "source": "CryptoSlate",
         "url": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
@@ -131,36 +216,24 @@
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
-      },
-      {
-        "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
-        "published": "Fri, 18 Dec 2026 15:00:02 +0000",
-        "assets": [
-          "BTC"
-        ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.25,
+      "score": -0.278,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Pete Hegseth out as Secretary of Defense by December 31?",
-        "volume_24h": 116220,
+        "volume_24h": 116246,
         "yes_price": 0.05,
         "category": "crypto",
         "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
       },
       {
         "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-        "volume_24h": 109268,
+        "volume_24h": 109293,
         "yes_price": 0.02,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237"
@@ -174,7 +247,7 @@
       },
       {
         "title": "Will Bitcoin dip to $35,000 in December?",
-        "volume_24h": 95719,
+        "volume_24h": 95720,
         "yes_price": 0.09,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026"
@@ -195,14 +268,14 @@
       },
       {
         "title": "Will Bitcoin reach $48,000 December 14-20?",
-        "volume_24h": 72566,
-        "yes_price": 0.16,
+        "volume_24h": 76923,
+        "yes_price": 0.17,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-14-20-2026"
       },
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 72564,
+        "volume_24h": 72540,
         "yes_price": 0.29,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
@@ -218,12 +291,12 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Market sentiment is fragmented as Bitcoin shows resilience, reclaiming $45,000 despite recent volatility and a $23 million whale movement. However, macroeconomic headwinds persist with the Bank of Japan raising rates to a 31-year high, signaling global tightening. Regulatory and security concerns also weigh on sentiment, specifically Coinbase’s identity verification provider change following a data breach and Bitget’s recent licensing developments in Dubai. Overall, price recovery battles significant institutional and security-related uncertainty."
+      "outlook": "Bearish",
+      "summary": "Bearish: 3 bullish vs 7 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 148,
+      "active_threads": 149,
       "mentions": {
         "BTC": 30,
         "XRP": 10,
@@ -243,77 +316,77 @@
     },
     "cg_trending": [
       {
+        "symbol": "NATIX",
+        "name": "NATIX Network",
+        "rank": 811,
+        "score": 0,
+        "change_24h": 2.54
+      },
+      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "score": 0,
-        "change_24h": -0.7
-      },
-      {
-        "symbol": "NATIX",
-        "name": "NATIX Network",
-        "rank": 813,
         "score": 1,
-        "change_24h": 2.55
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 41,
-        "score": 2,
-        "change_24h": 0.03
-      },
-      {
-        "symbol": "XTEN",
-        "name": "Extended",
-        "rank": 350,
-        "score": 3,
-        "change_24h": 16.62
-      },
-      {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 233,
-        "score": 4,
-        "change_24h": 0.21
-      },
-      {
-        "symbol": "KNTQ",
-        "name": "Kinetiq",
-        "rank": 268,
-        "score": 5,
-        "change_24h": 14.49
+        "change_24h": -0.73
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
+        "score": 2,
+        "change_24h": -0.17
+      },
+      {
+        "symbol": "XTEN",
+        "name": "Extended",
+        "rank": 355,
+        "score": 3,
+        "change_24h": 18.17
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 41,
+        "score": 4,
+        "change_24h": -0.02
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 67,
+        "score": 5,
+        "change_24h": 4.86
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 55,
         "score": 6,
-        "change_24h": -0.24
+        "change_24h": 4.64
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7292.04,
-        "change_24h": 1.33
+        "value": 7296.16,
+        "change_24h": 1.38
       },
       "nasdaq": {
-        "value": 24771.28,
-        "change_24h": 1.44
+        "value": 24790.08,
+        "change_24h": 1.51
       },
       "dow": {
-        "value": 49598.95,
-        "change_24h": 1.28
+        "value": 49622.63,
+        "change_24h": 1.32
       },
       "vix": {
-        "value": 18.12,
-        "change_24h": -11.09
+        "value": 18.06,
+        "change_24h": -11.38
       }
     },
     "market_mood": {
-      "score": 0.756,
+      "score": 0.776,
       "label": "Bullish",
       "color": "green"
     },
@@ -325,56 +398,61 @@
       },
       {
         "symbol": "TSLA",
-        "price_usd": 388.86,
-        "change_24h": 3.41
+        "price_usd": 388.5,
+        "change_24h": 3.32
       },
       {
         "symbol": "AAPL",
-        "price_usd": 337.76,
-        "change_24h": 2.75
+        "price_usd": 338.06,
+        "change_24h": 2.84
       },
       {
         "symbol": "MSFT",
-        "price_usd": 448.5,
-        "change_24h": 2.12
+        "price_usd": 449.46,
+        "change_24h": 2.34
       },
       {
         "symbol": "GOOGL",
-        "price_usd": 282.15,
-        "change_24h": 0.8
+        "price_usd": 282.33,
+        "change_24h": 0.86
+      },
+      {
+        "symbol": "AMZN",
+        "price_usd": 266.21,
+        "change_24h": 2.61
       },
       {
         "symbol": "META",
-        "price_usd": 714.09,
-        "change_24h": 1.46
+        "price_usd": 714.39,
+        "change_24h": 1.5
       },
       {
         "symbol": "AMD",
-        "price_usd": 512.78,
-        "change_24h": 1.11
+        "price_usd": 514.1,
+        "change_24h": 1.37
       },
       {
         "symbol": "PLTR",
-        "price_usd": 203.41,
-        "change_24h": 4.42
+        "price_usd": 203.65,
+        "change_24h": 4.54
       },
       {
         "symbol": "COIN",
-        "price_usd": 93.13,
-        "change_24h": 0.28
+        "price_usd": 93.18,
+        "change_24h": 0.33
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+        "title": "Something Weird Is Going On in Money Markets",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
-        "published": "Fri, 18 Dec 2026 18:26:47 GMT",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/something-weird-is-going-on-in-money-markets",
+        "published": "Fri, 18 Dec 2026 18:40:17 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
@@ -520,14 +598,14 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.156,
+      "score": -0.222,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "volume_24h": 220226,
+        "volume_24h": 220351,
         "yes_price": 0.08,
         "category": "finance",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
@@ -555,14 +633,14 @@
       },
       {
         "title": "US announces end of Iranian blockade by January 31, 2027?",
-        "volume_24h": 89480,
+        "volume_24h": 89503,
         "yes_price": 0.12,
         "category": "finance",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-january-31-2027"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 87969,
+        "volume_24h": 87940,
         "yes_price": 0.15,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
@@ -573,18 +651,11 @@
         "yes_price": 0.04,
         "category": "finance",
         "url": "https://polymarket.com/event/will-crude-oil-reach-a-new-all-time-high-by-march-31-2027"
-      },
-      {
-        "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-        "volume_24h": 60461,
-        "yes_price": 0.66,
-        "category": "finance",
-        "url": "https://polymarket.com/event/cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 3 bullish vs 3 bearish signals detected across finance prediction markets data."
+      "outlook": "Bullish",
+      "summary": "Bullish: 3 bullish vs 0 bearish signals detected across finance prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
@@ -593,7 +664,7 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 4 bullish vs 3 bearish signals detected across stock/finance news data."
+      "summary": "Mixed: 3 bullish vs 3 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
@@ -611,81 +682,98 @@
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3678.6,
-        "change_24h": -1.5
+        "value": 3675.4,
+        "change_24h": -1.59
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 81.29,
-        "change_24h": -0.27
+        "value": 81.26,
+        "change_24h": -0.31
       }
     ],
     "most_active": [
       {
         "symbol": "NVDA",
-        "volume": 176843023,
-        "price_usd": 138.9,
-        "change_24h": 0.82
+        "volume": 178684846,
+        "price_usd": 138.91,
+        "change_24h": 0.83
       },
       {
         "symbol": "SPY",
-        "volume": 49340145,
-        "price_usd": 725.96,
-        "change_24h": 0.95
+        "volume": 49861398,
+        "price_usd": 726.34,
+        "change_24h": 1.0
       },
       {
         "symbol": "AAPL",
-        "volume": 45070696,
-        "price_usd": 337.74,
-        "change_24h": 2.74
+        "volume": 45706131,
+        "price_usd": 338.05,
+        "change_24h": 2.83
       },
       {
         "symbol": "QQQ",
-        "volume": 36670288,
-        "price_usd": 675.54,
-        "change_24h": 1.22
+        "volume": 36963946,
+        "price_usd": 676.08,
+        "change_24h": 1.3
       },
       {
         "symbol": "AMZN",
-        "volume": 31059282,
-        "price_usd": 265.85,
-        "change_24h": 2.47
+        "volume": 31496673,
+        "price_usd": 266.2,
+        "change_24h": 2.61
       },
       {
         "symbol": "TSLA",
-        "volume": 27555487,
-        "price_usd": 388.92,
-        "change_24h": 3.43
+        "volume": 27921365,
+        "price_usd": 388.48,
+        "change_24h": 3.31
       },
       {
         "symbol": "BAC",
-        "volume": 24368422,
-        "price_usd": 46.76,
-        "change_24h": 1.4
+        "volume": 24724290,
+        "price_usd": 46.74,
+        "change_24h": 1.38
       },
       {
         "symbol": "GOOGL",
-        "volume": 19746327,
-        "price_usd": 282.14,
-        "change_24h": 0.79
+        "volume": 19897280,
+        "price_usd": 282.33,
+        "change_24h": 0.86
       },
       {
         "symbol": "PLTR",
-        "volume": 18666692,
-        "price_usd": 203.4,
-        "change_24h": 4.41
+        "volume": 18890036,
+        "price_usd": 203.65,
+        "change_24h": 4.54
       },
       {
         "symbol": "AMD",
-        "volume": 17864837,
-        "price_usd": 512.81,
-        "change_24h": 1.11
+        "volume": 18202970,
+        "price_usd": 514.17,
+        "change_24h": 1.38
       }
     ],
     "google_trends": {
       "stocks": [],
-      "crypto": []
+      "crypto": [
+        {
+          "keyword": "Bitcoin",
+          "interest_score": 68
+        },
+        {
+          "keyword": "Ethereum",
+          "interest_score": 5
+        },
+        {
+          "keyword": "Solana",
+          "interest_score": 6
+        },
+        {
+          "keyword": "crypto",
+          "interest_score": 12
+        }
+      ]
     }
   },
   "portfolio": [
@@ -725,15 +813,15 @@
       "symbol": "XYLD",
       "name": "Global X S&P 500 Covered Call",
       "type": "Covered Call Income",
-      "price_usd": 39.81,
-      "change_1d": 1.27,
-      "change_1w": 2.66,
-      "change_1m": 0.7,
+      "price_usd": 39.83,
+      "change_1d": 1.31,
+      "change_1w": 2.69,
+      "change_1m": 0.74,
       "high_3m": 41.27,
       "low_3m": 37.52,
       "week52_high": 42.0,
       "week52_low": 37.68,
-      "rsi": 63.3,
+      "rsi": 63.4,
       "div_yield": 6.56,
       "last_div": null,
       "outlook": {
@@ -747,7 +835,7 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 63.3 — Above neutral, mild upward momentum ↑",
+          "RSI 63.4 — Above neutral, mild upward momentum ↑",
           "5-day momentum +2.7% — short-term buying pressure ↑",
           "1-month return +0.7% — range-bound"
         ]
@@ -757,15 +845,15 @@
       "symbol": "JEPQ",
       "name": "JPMorgan Nasdaq Equity Premium",
       "type": "Equity Income",
-      "price_usd": 55.02,
-      "change_1d": 0.88,
-      "change_1w": 4.09,
-      "change_1m": 1.82,
+      "price_usd": 55.03,
+      "change_1d": 0.9,
+      "change_1w": 4.11,
+      "change_1m": 1.83,
       "high_3m": 59.98,
       "low_3m": 50.24,
       "week52_high": 61.72,
       "week52_low": 50.525,
-      "rsi": 55.4,
+      "rsi": 55.5,
       "div_yield": 12.73,
       "last_div": null,
       "outlook": {
@@ -779,7 +867,7 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 55.4 — Above neutral, mild upward momentum ↑",
+          "RSI 55.5 — Above neutral, mild upward momentum ↑",
           "5-day momentum +4.1% — short-term buying pressure ↑",
           "1-month return +1.8% — range-bound"
         ]
@@ -789,15 +877,15 @@
       "symbol": "SCHD",
       "name": "Schwab US Dividend Equity",
       "type": "Dividend Growth",
-      "price_usd": 34.19,
-      "change_1d": 1.47,
-      "change_1w": 0.49,
-      "change_1m": -0.7,
+      "price_usd": 34.2,
+      "change_1d": 1.51,
+      "change_1w": 0.53,
+      "change_1m": -0.66,
       "high_3m": 35.92,
       "low_3m": 32.27,
       "week52_high": 36.38,
       "week52_low": 27.28,
-      "rsi": 38.5,
+      "rsi": 38.7,
       "div_yield": 2.98,
       "last_div": null,
       "outlook": {
@@ -811,7 +899,7 @@
         "reasons": [
           "Price below 20-day moving average ↓",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 38.5 — Below neutral, mild downward pressure ↓",
+          "RSI 38.7 — Below neutral, mild downward pressure ↓",
           "5-day momentum +0.5% — consolidating sideways →",
           "1-month return -0.7% — range-bound"
         ]
@@ -821,15 +909,15 @@
       "symbol": "QQQM",
       "name": "Invesco Nasdaq 100",
       "type": "Growth",
-      "price_usd": 278.21,
-      "change_1d": 1.23,
-      "change_1w": 5.49,
-      "change_1m": 2.44,
+      "price_usd": 278.42,
+      "change_1d": 1.3,
+      "change_1w": 5.57,
+      "change_1m": 2.52,
       "high_3m": 312.76,
       "low_3m": 251.23,
       "week52_high": 314.115,
       "week52_low": 228.75,
-      "rsi": 55.9,
+      "rsi": 56.0,
       "div_yield": 49.0,
       "last_div": null,
       "outlook": {
@@ -843,9 +931,9 @@
         "reasons": [
           "Price above 20-day moving average ↑",
           "Short-term trend below long-term (bearish cross) ↓",
-          "RSI 55.9 — Above neutral, mild upward momentum ↑",
-          "5-day momentum +5.5% — short-term buying pressure ↑",
-          "1-month return +2.4% — range-bound"
+          "RSI 56.0 — Above neutral, mild upward momentum ↑",
+          "5-day momentum +5.6% — short-term buying pressure ↑",
+          "1-month return +2.5% — range-bound"
         ]
       }
     }
