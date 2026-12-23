@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:31:19Z",
+  "updated_at": "2026-12-23T10:40:53Z",
   "crypto": {
     "fear_greed": {
       "value": 10,
@@ -7,7 +7,80 @@
       "previous_value": 12,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 47213,
+        "change_24h": 3.57,
+        "market_cap": 950135584047,
+        "volume_24h": 33648235147
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1516.74,
+        "change_24h": 2.63,
+        "market_cap": 185542120513,
+        "volume_24h": 11752014092
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 449.72,
+        "change_24h": 1.03,
+        "market_cap": 59141717382,
+        "volume_24h": 557585240
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.769839,
+        "change_24h": 2.56,
+        "market_cap": 49074620584,
+        "volume_24h": 1594491042
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 59.03,
+        "change_24h": 2.18,
+        "market_cap": 35211980135,
+        "volume_24h": 3992091898
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04958542,
+        "change_24h": 3.62,
+        "market_cap": 7795054814,
+        "volume_24h": 513401214
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.7,
+        "change_24h": 0.81,
+        "market_cap": 5990685219,
+        "volume_24h": 164715179
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.127744,
+        "change_24h": 1.62,
+        "market_cap": 4805149295,
+        "volume_24h": 358699510
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.69,
+        "change_24h": -0.23,
+        "market_cap": 2545096397,
+        "volume_24h": 167139056
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -18,9 +91,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
       },
       {
         "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
@@ -30,9 +103,9 @@
         "assets": [
           "ETH"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.3,
+        "color": "red"
       },
       {
         "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
@@ -42,9 +115,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.2,
+        "color": "yellow"
       },
       {
         "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
@@ -54,9 +127,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
       },
       {
         "title": "China takes another swing at Bitcoin mining, this time targets rig production",
@@ -66,9 +139,9 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -0.6,
+        "color": "red"
       },
       {
         "title": "Here’s what happened in crypto today",
@@ -86,9 +159,9 @@
         "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
         "published": "Tue, 22 Dec 2026 19:01:02 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 0.8,
+        "color": "green"
       },
       {
         "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
@@ -96,9 +169,9 @@
         "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
         "published": "Tue, 22 Dec 2026 17:01:03 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 0.5,
+        "color": "green"
       },
       {
         "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
@@ -107,7 +180,7 @@
         "published": "Tue, 22 Dec 2026 16:01:02 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -1.0,
+        "score": -0.7,
         "color": "red"
       },
       {
@@ -118,9 +191,9 @@
         "assets": [
           "SOL"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.9,
+        "color": "red"
       },
       {
         "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
@@ -130,9 +203,9 @@
         "assets": [
           "SOL"
         ],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 0.6,
+        "color": "green"
       },
       {
         "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
@@ -140,44 +213,44 @@
         "url": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
         "published": "Wed, 23 Dec 2026 04:40:45 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": 0.167,
+      "score": -0.142,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 195434,
+        "volume_24h": 256247,
         "yes_price": 0.14,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
       },
       {
         "title": "Will Bitcoin dip to $42,000 December 21-27?",
-        "volume_24h": 125727,
-        "yes_price": 0.13,
+        "volume_24h": 125587,
+        "yes_price": 0.14,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-21-27-2026"
       },
       {
-        "title": "Will Bitcoin reach $50,000 in December?",
-        "volume_24h": 92943,
-        "yes_price": 0.51,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10"
-      },
-      {
         "title": "Will the price of Bitcoin be above $46,000 on December 23?",
-        "volume_24h": 90545,
+        "volume_24h": 93773,
         "yes_price": 0.88,
         "category": "crypto",
         "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-23-2026"
+      },
+      {
+        "title": "Will Bitcoin reach $50,000 in December?",
+        "volume_24h": 92984,
+        "yes_price": 0.52,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10"
       },
       {
         "title": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
@@ -188,14 +261,14 @@
       },
       {
         "title": "Will Bitcoin reach $55,000 by December 31, 2026?",
-        "volume_24h": 87196,
+        "volume_24h": 87210,
         "yes_price": 0.11,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9"
       },
       {
         "title": "Will Bitcoin dip to $42,500 in December?",
-        "volume_24h": 84735,
+        "volume_24h": 85376,
         "yes_price": 0.27,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5"
@@ -219,7 +292,7 @@
     },
     "news_summary": {
       "outlook": "Bullish",
-      "summary": "Bullish: 8 bullish vs 0 bearish signals detected across crypto news data."
+      "summary": "Bullish: 8 bullish vs 2 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
@@ -247,49 +320,49 @@
         "name": "Zcash",
         "rank": 11,
         "score": 0,
-        "change_24h": 16.18
+        "change_24h": 15.9
       },
       {
         "symbol": "DIA",
         "name": "DIA",
-        "rank": 561,
+        "rank": 562,
         "score": 1,
-        "change_24h": 133.02
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 72,
-        "score": 2,
-        "change_24h": 0.52
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "score": 3,
-        "change_24h": 3.1
+        "change_24h": 121.68
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 100,
+        "score": 2,
+        "change_24h": 14.62
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 72,
+        "score": 3,
+        "change_24h": -0.93
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
         "score": 4,
-        "change_24h": 15.31
+        "change_24h": 2.64
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 51,
         "score": 5,
-        "change_24h": 2.7
+        "change_24h": 3.02
       },
       {
-        "symbol": "DNA",
-        "name": "NeoSoul",
-        "rank": 739,
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 720,
         "score": 6,
-        "change_24h": 0.83
+        "change_24h": -13.21
       }
     ]
   },
@@ -309,6 +382,16 @@
     "top_mentioned": [],
     "news": [
       {
+        "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+        "published": "Wed, 23 Dec 2026 08:22:36 GMT",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
         "title": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
         "source": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
@@ -327,16 +410,6 @@
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
-      },
-      {
-        "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
-        "published": "Wed, 23 Dec 2026 09:47:52 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
       },
       {
         "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -435,73 +508,73 @@
         "color": "red"
       },
       {
-        "title": "Jeff Bezos’ divorce cost him $5.3 million for every day he was married. MacKenzie Scott has given the money away nearly twice as fast",
+        "title": "‘We can survive off-grid’: Sam Altman has reinforced basements and a $2.2 million backup power plan for his Napa ranch",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/23/jeff-bezos-divorce-cost-5-3-million-per-day-he-was-married-mackenzie-scott-philanthropy-26-billion/",
-        "published": "Wed, 23 Dec 2026 08:04:00 +0000",
+        "url": "https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/",
+        "published": "Wed, 23 Dec 2026 10:09:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "Half of office days are spent entirely on Zoom, and workers with the longest commutes care most about free drinks",
+        "title": "Execs are spreading holiday cheer with company-wide shutdowns, donation matching, employee bonuses, and frozen meat from the farm",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/23/office-zoom-commute-free-drinks-new-york-fed-bevi/",
-        "published": "Wed, 23 Dec 2026 08:00:00 +0000",
+        "url": "https://fortune.com/2026/12/23/execs-spreading-holiday-cheer-company-wide-shutdowns-donation-matching-employee-bonuses-frozen-meat-from-farm/",
+        "published": "Wed, 23 Dec 2026 10:00:00 +0000",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
-        "title": "The skilled trades had a breakout year in 2026—and six-figure opportunities for electricians and plumbers are only growing",
+        "title": "MrBeast, worth an estimated $2.6 billion, faces a new backlash over filming in the Colosseum",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/23/skilled-trades-2026-recap-growing-demand-weak-supply-six-figure-job-opportunities-fortune-500-investment-electricans-plumbers/",
-        "published": "Wed, 23 Dec 2026 07:00:00 +0000",
+        "url": "https://fortune.com/2026/12/23/mrbeast-colosseum-beast-games-controversies-net-worth/",
+        "published": "Wed, 23 Dec 2026 09:51:00 +0000",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": -0.133,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.4,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
         "title": "US x Iran effective ceasefire continues through December 25, 2026?",
-        "volume_24h": 254367,
+        "volume_24h": 252619,
         "yes_price": 0.92,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
       },
       {
-        "title": "Will John McEntee win the 2028 US Presidential Election?",
-        "volume_24h": 233945,
-        "yes_price": 0.04,
-        "category": "finance",
-        "url": "https://polymarket.com/event/will-john-mcentee-win-the-2028-us-presidential-election"
-      },
-      {
         "title": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
-        "volume_24h": 221682,
+        "volume_24h": 221690,
         "yes_price": 0.04,
         "category": "finance",
         "url": "https://polymarket.com/event/will-abdul-el-sayed-win-the-2028-us-presidential-election"
       },
       {
+        "title": "Will John McEntee win the 2028 US Presidential Election?",
+        "volume_24h": 213955,
+        "yes_price": 0.04,
+        "category": "finance",
+        "url": "https://polymarket.com/event/will-john-mcentee-win-the-2028-us-presidential-election"
+      },
+      {
         "title": "US x Iran effective ceasefire continues through December 31, 2026?",
-        "volume_24h": 170029,
+        "volume_24h": 169701,
         "yes_price": 0.74,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
       },
       {
         "title": "Israel x Iran ceasefire continues through December 31?",
-        "volume_24h": 108588,
+        "volume_24h": 109808,
         "yes_price": 0.94,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415"
@@ -515,14 +588,14 @@
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 91168,
+        "volume_24h": 91134,
         "yes_price": 0.14,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
       },
       {
         "title": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "volume_24h": 90521,
+        "volume_24h": 90403,
         "yes_price": 0.04,
         "category": "finance",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
@@ -538,8 +611,8 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: 4 bullish vs 7 bearish signals detected across stock/finance news data."
+      "outlook": "Mixed",
+      "summary": "Mixed: 5 bullish vs 7 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
@@ -551,20 +624,20 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 106.26,
-        "change_24h": 0.09
+        "value": 106.24,
+        "change_24h": 0.07
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3621.2,
-        "change_24h": 0.39
+        "value": 3618.4,
+        "change_24h": 0.31
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 81.47,
-        "change_24h": -3.4
+        "value": 81.52,
+        "change_24h": -3.34
       }
     ],
     "most_active": [
@@ -634,11 +707,11 @@
       "crypto": [
         {
           "keyword": "Bitcoin",
-          "interest_score": 41
+          "interest_score": 44
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 3
+          "interest_score": 4
         },
         {
           "keyword": "Solana",
@@ -646,7 +719,7 @@
         },
         {
           "keyword": "crypto",
-          "interest_score": 10
+          "interest_score": 11
         }
       ]
     }
