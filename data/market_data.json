@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:41:47Z",
+  "updated_at": "2026-12-30T12:51:14Z",
   "crypto": {
     "fear_greed": {
       "value": 10,
@@ -7,7 +7,80 @@
       "previous_value": 12,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 48665,
+        "change_24h": 0.68,
+        "market_cap": 979259740473,
+        "volume_24h": 22516658556
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1577.87,
+        "change_24h": 1.9,
+        "market_cap": 193007050180,
+        "volume_24h": 7726513351
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 460.89,
+        "change_24h": 0.41,
+        "market_cap": 60597990883,
+        "volume_24h": 358509515
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.755579,
+        "change_24h": 0.22,
+        "market_cap": 48158771806,
+        "volume_24h": 875602952
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 60.35,
+        "change_24h": 1.34,
+        "market_cap": 36013021969,
+        "volume_24h": 1524874051
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04685352,
+        "change_24h": 1.02,
+        "market_cap": 7363567043,
+        "volume_24h": 346114594
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.55,
+        "change_24h": 0.17,
+        "market_cap": 5872709219,
+        "volume_24h": 143934846
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.124911,
+        "change_24h": 1.4,
+        "market_cap": 4699124212,
+        "volume_24h": 223599279
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.62,
+        "change_24h": 0.61,
+        "market_cap": 2513004279,
+        "volume_24h": 88133628
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -37,7 +110,7 @@
         "published": "Wed, 30 Dec 2026 10:14:59 +0000",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.9,
+        "score": 0.8,
         "color": "green"
       },
       {
@@ -82,7 +155,7 @@
         "published": "Wed, 30 Dec 2026 11:01:03 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.8,
+        "score": -0.6,
         "color": "red"
       },
       {
@@ -102,7 +175,7 @@
         "published": "Tue, 29 Dec 2026 20:34:57 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.6,
+        "score": -0.8,
         "color": "red"
       },
       {
@@ -136,55 +209,55 @@
           "BTC"
         ],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.292,
+      "score": -0.283,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Will Bitcoin dip to $47,500 in December?",
-        "volume_24h": 107757,
-        "yes_price": 0.47,
+        "volume_24h": 109416,
+        "yes_price": 0.44,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24"
       },
       {
         "title": "Will Bitcoin reach $52,500 in December?",
-        "volume_24h": 99256,
+        "volume_24h": 98761,
         "yes_price": 0.05,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026"
       },
       {
         "title": "Will the price of Bitcoin be above $50,000 on December 30?",
-        "volume_24h": 78699,
-        "yes_price": 0.04,
+        "volume_24h": 80307,
+        "yes_price": 0.05,
         "category": "crypto",
         "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-30-2026"
       },
       {
         "title": "Will Bitcoin dip to $45,000 in December?",
-        "volume_24h": 63820,
+        "volume_24h": 63615,
         "yes_price": 0.06,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23"
       },
       {
         "title": "Will Bitcoin reach $50,000 in December?",
-        "volume_24h": 61486,
-        "yes_price": 0.41,
+        "volume_24h": 61978,
+        "yes_price": 0.42,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-28"
       },
       {
         "title": "Will the price of Bitcoin be above $48,000 on December 30?",
-        "volume_24h": 58101,
-        "yes_price": 0.82,
+        "volume_24h": 58583,
+        "yes_price": 0.85,
         "category": "crypto",
         "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-30-2026"
       },
@@ -204,20 +277,20 @@
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: Prediction markets heavily favor Bitcoin remaining relatively stable near current levels through December. Specifically, 82% of participants expect BTC to stay above $48,000 on December 30, with a low 6% chance assigned to a deeper drop to $45,000. Meanwhile, upside enthusiasm is muted, as only 41% foresee BTC hitting $50,000 this month, and just 4% expect it to exceed $50,000 by year-end, reflecting an overall range-bound outlook."
+      "outlook": "Mixed",
+      "summary": "Mixed: Bitcoin prediction markets show restrained optimism, with an 85% probability that the price will stay above $48,000 on December 30 ($58,583 volume). However, downside caution persists, indicated by a notable 44% chance of a dip to $47,500 ($109,416 volume) and only a 42% chance of reaching $50,000 ($61,978 volume). Meanwhile, longer-term bets reflect skepticism, showing just 24% odds for Anthropic's 2027 revenue exceeding $180B and 17% for Ornn B200 rental prices topping $8.50."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: The discussion data provided is entirely blank with no mentioned assets, subreddits, or specific price numbers. While typical crypto sentiment often swings between optimism regarding adoption and fear of regulatory crackdowns, the complete absence of actual data points makes it impossible to determine a definitive market direction for specific tokens at this moment."
+      "summary": "Mixed: 0 bullish vs 0 bearish signals detected across crypto Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Bearish",
-      "summary": "Bearish: European exchanges warn of trading restrictions ahead of tax deadlines, and South Korea blocked Naver's $11.3 billion Upbit parent takeover. Additionally, analysts revealed a Coinbase hacker stole $87 million after 19 months of preparation, and 2026 ETF data showed investors heading for the exits. Despite Venice's VVV token extending December gains to nearly 60% and Bitcoin eyeing a $50K breakout, regulatory pressures, security breaches, and macro outflows dominate the negative sentiment."
+      "outlook": "Bullish",
+      "summary": "Bullish: 9 bullish vs 3 bearish signals detected across crypto news data."
     },
     "fourchain": {
-      "thread_count": 201,
+      "thread_count": 200,
       "active_threads": 153,
       "mentions": {
         "BTC": 31,
@@ -240,51 +313,51 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "rank": 40,
+        "rank": 42,
         "score": 0,
-        "change_24h": -9.0
-      },
-      {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 79,
-        "score": 1,
-        "change_24h": 144.82
+        "change_24h": -10.74
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 10,
-        "score": 2,
-        "change_24h": 15.95
+        "score": 1,
+        "change_24h": 16.74
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 90,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 79,
+        "score": 2,
+        "change_24h": 125.55
+      },
+      {
+        "symbol": "RED",
+        "name": "RedStone",
+        "rank": 256,
         "score": 3,
-        "change_24h": 23.86
+        "change_24h": 83.63
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 43,
         "score": 4,
-        "change_24h": -4.34
+        "change_24h": -4.39
       },
       {
-        "symbol": "RED",
-        "name": "RedStone",
-        "rank": 251,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 90,
         "score": 5,
-        "change_24h": 92.98
+        "change_24h": 24.03
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "rank": 24,
         "score": 6,
-        "change_24h": 8.68
+        "change_24h": 10.45
       }
     ]
   },
@@ -317,6 +390,11 @@
         "symbol": "NVDA",
         "price_usd": 140.11,
         "change_24h": -1.23
+      },
+      {
+        "symbol": "TSLA",
+        "price_usd": 384.24,
+        "change_24h": -0.41
       },
       {
         "symbol": "AAPL",
@@ -362,6 +440,16 @@
     "top_mentioned": [],
     "news": [
       {
+        "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+        "published": "Wed, 30 Dec 2026 04:32:09 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
         "title": "Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap",
         "source": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
@@ -382,23 +470,13 @@
         "color": "yellow"
       },
       {
-        "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
-        "published": "Wed, 30 Dec 2026 10:00:32 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.6,
-        "color": "green"
-      },
-      {
         "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
         "published": "Wed, 30 Dec 2026 12:00:01 GMT",
         "assets": [],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -407,9 +485,9 @@
         "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
         "published": "Wed, 30 Dec 2026 06:44:35 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.3,
-        "color": "green"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -417,9 +495,9 @@
         "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
         "published": "Wed, 30 Dec 2026 10:31:09 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.5,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
       },
       {
         "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -427,9 +505,9 @@
         "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
         "published": "Wed, 30 Dec 2026 12:30:00 GMT",
         "assets": [],
-        "sentiment": "Bullish",
-        "score": 0.4,
-        "color": "green"
+        "sentiment": "Bearish",
+        "score": -0.6,
+        "color": "red"
       },
       {
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -438,7 +516,7 @@
         "published": "Wed, 30 Dec 2026 12:15:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.4,
+        "score": -0.333,
         "color": "red"
       },
       {
@@ -447,9 +525,9 @@
         "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
         "published": "Wed, 30 Dec 2026 12:01:00 GMT",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.6,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 0.5,
+        "color": "green"
       },
       {
         "title": "Wall Street Banks Prepare to Sell Billions of Dollars of X Loans",
@@ -458,7 +536,7 @@
         "published": "Fri, 24 Jan 2025 15:37:00 -0500",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.3,
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -467,9 +545,9 @@
         "url": "https://www.wsj.com/articles/canada-to-provide-720-million-to-canada-post-to-avoid-insolvency-at-mail-service-fc09a6b9?mod=pls_whats_news_us_business_f",
         "published": "Fri, 24 Jan 2025 15:13:00 -0500",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.2,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
         "title": "Amazon Willing to Discuss Quebec Shutdown With Canadian Officials",
@@ -480,7 +558,7 @@
           "AMZN"
         ],
         "sentiment": "Bearish",
-        "score": -0.3,
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -490,7 +568,7 @@
         "published": "Wed, 30 Dec 2026 11:23:00 +0000",
         "assets": [],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -509,15 +587,15 @@
         "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/",
         "published": "Wed, 30 Dec 2026 10:23:37 +0000",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -0.7,
-        "color": "red"
+        "sentiment": "Neutral",
+        "score": -0.2,
+        "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.113,
-      "label": "Neutral",
-      "color": "yellow"
+      "score": -0.309,
+      "label": "Bearish",
+      "color": "red"
     },
     "polymarket": [
       {
@@ -529,66 +607,66 @@
       },
       {
         "title": "US x Cuba effective ceasefire continues through January 15, 2027?",
-        "volume_24h": 154905,
+        "volume_24h": 154568,
         "yes_price": 0.69,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-january-15-2027"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 154137,
+        "volume_24h": 152737,
         "yes_price": 0.12,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
       },
       {
         "title": "US x Cuba effective ceasefire continues through December 30, 2026?",
-        "volume_24h": 140873,
+        "volume_24h": 140851,
         "yes_price": 0.98,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-december-30-2026"
       },
       {
         "title": "Will Trump veto the chip export bill?",
-        "volume_24h": 116962,
+        "volume_24h": 114159,
         "yes_price": 0.09,
         "category": "finance",
         "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill"
       },
       {
         "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 112637,
+        "volume_24h": 112683,
         "yes_price": 0.1,
         "category": "finance",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
       },
       {
         "title": "US x Cuba effective ceasefire continues through January 31, 2027?",
-        "volume_24h": 108776,
+        "volume_24h": 107742,
         "yes_price": 0.58,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-january-31-2027"
       },
       {
         "title": "US x Cuba effective ceasefire continues through December 31, 2026?",
-        "volume_24h": 77411,
+        "volume_24h": 77052,
         "yes_price": 0.94,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-cuba-effective-ceasefire-continues-through-december-31-2026"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: Markets anticipate economic stability, pricing an 88% probability that the Fed will increase interest rates by 25 bps by January 2027, with only 12% expecting no change. Geopolitical confidence is similarly high, reflected in strong expectations for a lasting US-Cuba ceasefire through late 2026 and early 2027 (reaching 98% by December 30). Additionally, traders heavily discount tail risks, pricing just a 10% chance of a Chinese invasion of Taiwan and a 9% likelihood of a Trump chip export veto."
+      "outlook": "Mixed",
+      "summary": "Mixed: Prediction markets indicate strong confidence that the US-Cuba ceasefire will hold through late 2026 and January 2027 (up to 98% volume-backed). Investors also overwhelmingly expect the Federal Reserve to implement a 25 bps rate hike after its January 2027 meeting (88%), while discounting a rate freeze (12%). Conversely, geopolitical and legislative risks remain heavily discounted, with only a 9% probability assigned to a Trump chip export bill veto and a 10% chance of a Chinese invasion of Taiwan by late 2027."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Despite high mentions across subreddits like r/WallStreetBets and r/stocks, the sentiment lacks a clear consensus. While growth-oriented retail investors show optimism for potential breakout tech stocks, value investors express caution over rising inflation and tightening monetary policy. Specific catalysts remain absent from the limited data provided, leaving traders divided on whether to buy the dip or protect capital amidst broader macroeconomic uncertainty."
+      "summary": "Mixed: The provided dataset contains no specific stock names, mention numbers, or discussion metrics from subreddits to determine a definitive market direction. While retail trading communities like r/wallstreetbets and r/stocks frequently drive high-conviction sentiment, the lack of underlying data makes it impossible to gauge whether traders are leaning bullish or bearish on particular equities at this time."
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Markets drift ahead of Fed minutes while oil holds steady. Sentiment receives a bullish boost from Japan’s SMFG acquiring Yes Bank in a $5.7 billion deal, speculative 2027 Bitcoin forecasts reaching $150,000, and beaten-down equities offering tax-loss opportunities. Conversely, bearish undertones persist due to Claude Desktop privacy backlash testing Anthropic and growing retirement anxiety over depleted 401(k)s, balancing broader market momentum."
+      "summary": "Mixed: Market sentiment is leaning cautious as aluminum shifts from shortage to surplus, signaling a bearish trend for metals. While investors await Fed minutes and monitor oil markets, concerns persist regarding tax-loss selling in beaten-down stocks and retiree 401(k) stability. Despite speculative Bitcoin predictions ranging from $25,000 to $150,000 by 2027, the prevailing atmosphere remains neutral to bearish as year-end uncertainty and commodity surpluses weigh on broader investor confidence."
     },
     "macro": [
       {
@@ -600,20 +678,20 @@
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 106.92,
+        "value": 106.91,
         "change_24h": 0.1
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3538.9,
-        "change_24h": -0.71
+        "value": 3541.1,
+        "change_24h": -0.65
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 76.81,
-        "change_24h": -2.69
+        "value": 76.87,
+        "change_24h": -2.61
       }
     ],
     "most_active": [
@@ -683,11 +761,11 @@
       "crypto": [
         {
           "keyword": "Bitcoin",
-          "interest_score": 60
+          "interest_score": 63
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 6
+          "interest_score": 5
         },
         {
           "keyword": "Solana",
@@ -695,7 +773,7 @@
         },
         {
           "keyword": "crypto",
-          "interest_score": 15
+          "interest_score": 13
         }
       ]
     }
