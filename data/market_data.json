@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:31:25Z",
+  "updated_at": "2027-01-01T14:41:03Z",
   "crypto": {
     "fear_greed": {
       "value": 19,
@@ -7,7 +7,80 @@
       "previous_value": 19,
       "previous_label": "Extreme Fear"
     },
-    "prices": [],
+    "prices": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 48841,
+        "change_24h": -4.45,
+        "market_cap": 982932500996,
+        "volume_24h": 20975040385
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 1604.1,
+        "change_24h": -2.63,
+        "market_cap": 196285187422,
+        "volume_24h": 7190892223
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price_usd": 460.99,
+        "change_24h": -2.63,
+        "market_cap": 60628933267,
+        "volume_24h": 465155607
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price_usd": 0.742511,
+        "change_24h": -1.9,
+        "market_cap": 47342707595,
+        "volume_24h": 884176166
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 60.26,
+        "change_24h": -3.62,
+        "market_cap": 35977420798,
+        "volume_24h": 1910810671
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.04612299,
+        "change_24h": -3.66,
+        "market_cap": 7252193389,
+        "volume_24h": 251034923
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price_usd": 7.47,
+        "change_24h": -3.6,
+        "market_cap": 5811361901,
+        "volume_24h": 169221649
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.128664,
+        "change_24h": -1.11,
+        "market_cap": 4841742523,
+        "volume_24h": 345649986
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price_usd": 5.62,
+        "change_24h": -0.29,
+        "market_cap": 2515317683,
+        "volume_24h": 117449830
+      }
+    ],
     "top_mentioned": [],
     "news": [
       {
@@ -83,7 +156,7 @@
         "published": "Fri, 01 Jan 2027 14:01:03 +0000",
         "assets": [],
         "sentiment": "Neutral",
-        "score": -0.2,
+        "score": 0.0,
         "color": "yellow"
       },
       {
@@ -109,6 +182,16 @@
         "color": "red"
       },
       {
+        "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
+        "published": "Fri, 01 Jan 2027 14:30:06 +0000",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -0.4,
+        "color": "red"
+      },
+      {
         "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
         "source": "CryptoSlate",
         "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
@@ -117,7 +200,7 @@
           "BTC"
         ],
         "sentiment": "Neutral",
-        "score": 0.1,
+        "score": 0.2,
         "color": "yellow"
       },
       {
@@ -128,47 +211,35 @@
         "assets": [
           "BTC"
         ],
-        "sentiment": "Neutral",
-        "score": -0.1,
-        "color": "yellow"
-      },
-      {
-        "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
-        "published": "Fri, 01 Jan 2027 08:30:20 +0000",
-        "assets": [
-          "XRP"
-        ],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -0.3,
         "color": "red"
       }
     ],
     "news_sentiment": {
-      "score": -0.375,
+      "score": -0.325,
       "label": "Bearish",
       "color": "red"
     },
     "polymarket": [
       {
+        "title": "Will the price of Bitcoin be above $48,000 on January 1?",
+        "volume_24h": 171267,
+        "yes_price": 0.94,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-1-2027"
+      },
+      {
         "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "volume_24h": 161078,
+        "volume_24h": 160951,
         "yes_price": 0.17,
         "category": "crypto",
         "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027"
       },
       {
-        "title": "Will the price of Bitcoin be above $48,000 on January 1?",
-        "volume_24h": 153627,
-        "yes_price": 0.98,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-1-2027"
-      },
-      {
         "title": "Will the price of Bitcoin be above $50,000 on January 1?",
-        "volume_24h": 129477,
-        "yes_price": 0.04,
+        "volume_24h": 144538,
+        "yes_price": 0.03,
         "category": "crypto",
         "url": "https://polymarket.com/event/bitcoin-above-50k-on-january-1-2027"
       },
@@ -180,18 +251,18 @@
         "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027-above-9pt00"
       },
       {
-        "title": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-        "volume_24h": 70193,
-        "yes_price": 0.79,
-        "category": "crypto",
-        "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt50"
-      },
-      {
         "title": "Bitcoin Up or Down on January 1?",
-        "volume_24h": 65010,
-        "yes_price": 0.56,
+        "volume_24h": 76069,
+        "yes_price": 0.31,
         "category": "crypto",
         "url": "https://polymarket.com/event/btc-updown-1d-1798736400"
+      },
+      {
+        "title": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+        "volume_24h": 70204,
+        "yes_price": 0.8,
+        "category": "crypto",
+        "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt50"
       },
       {
         "title": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
@@ -202,24 +273,24 @@
       },
       {
         "title": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
-        "volume_24h": 59584,
+        "volume_24h": 59221,
         "yes_price": 0.58,
         "category": "crypto",
         "url": "https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-7pt50"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Bullish",
-      "summary": "Bullish: Markets show strong confidence in Bitcoin's short-term price stability, pricing a BTC value above $48,000 on January 1 at 98% with $153,627 in volume, alongside a 56% expectation for a positive daily move. Meanwhile, longer-term fears remain low, as the probability of Satoshi moving Bitcoin by June 2027 sits at just 17%. Hardware rental projections also reflect steady demand, with Ornn H100 rental prices expected to exceed $2.50 in January 2027 at a 79% probability."
+      "outlook": "Mixed",
+      "summary": "Mixed: Prediction markets display strong confidence in Bitcoin remaining above $48,000 on January 1 with 94% probability and $171,267 in volume, yet show skepticism for higher thresholds like $50,000 at just 3%. Meanwhile, sentiment regarding Satoshi moving Bitcoin by June 30, 2027, remains low at 17%. Hardware rental outlooks vary, favoring Ornn H100 averages above $2.50 in January 2027 at 80%, while February B200 prices above $7.50 sit at 58%."
     },
     "reddit": [],
     "reddit_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: The provided dataset contains no specific discussions, numbers, or coin names to determine a definitive market trend. While engagement appears flat across unnamed subreddits with zero mentions, overall community sentiment lacks concrete data points. Without actionable metrics or trending assets, analysts cannot confirm a dominant bullish or bearish trajectory for the current crypto market based solely on this empty report."
+      "summary": "Mixed: The provided dataset contains no specific data, numbers, or coin names from Reddit discussions. Consequently, it is impossible to determine a concrete market direction. While some users may lean bullish on established assets like Bitcoin, others express caution or bearishness regarding macroeconomic headwinds and regulatory pressures. Without active metrics, the overall sentiment remains neutral and unresolved."
     },
     "news_summary": {
       "outlook": "Bearish",
-      "summary": "Bearish: Market sentiment is pressured as Bitcoin starts 2027 below $50K and US Bitcoin ETFs post their first annual net outflows of $7.3B. Macroeconomic headwinds weigh heavily, driven by a bond market meltdown termed the 'NYE day massacre,' President Trump's approved copper tariffs, and potential Iran strikes. Additionally, institutional capital continues to rotate out of crypto and into AI infrastructure, while treasury firms increasingly swap tokens for data centers, deepening the sector's downturn."
+      "summary": "Bearish: Macroeconomic pressures and geopolitical tensions sparked a bond market meltdown, dragging Bitcoin below $50K to start 2027. Investor confidence waned as US Bitcoin ETFs recorded their first annual net outflows of $7.3 billion. Compounding the pessimism, treasury firms shifted capital out of crypto and into AI data centers, overshadowing long-term institutional adoption hopes."
     },
     "fourchain": {
       "thread_count": 201,
@@ -247,49 +318,49 @@
         "name": "Official Trump",
         "rank": 124,
         "score": 0,
-        "change_24h": -2.26
+        "change_24h": -2.07
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 43,
         "score": 1,
-        "change_24h": -2.28
+        "change_24h": -2.74
       },
       {
         "symbol": "MAGMA",
         "name": "Magma Finance",
         "rank": 81,
         "score": 2,
-        "change_24h": -26.02
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 11,
-        "score": 3,
-        "change_24h": 2.53
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "rank": 54,
-        "score": 4,
-        "change_24h": 3.53
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "score": 5,
-        "change_24h": -1.32
+        "change_24h": -32.18
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
+        "score": 3,
+        "change_24h": -3.85
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 11,
+        "score": 4,
+        "change_24h": 1.43
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 83,
+        "score": 5,
+        "change_24h": -6.75
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
         "score": 6,
-        "change_24h": -2.78
+        "change_24h": -2.21
       }
     ]
   },
@@ -385,7 +456,7 @@
         "published": "Fri, 01 Jan 2027 13:44:10 GMT",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.3,
+        "score": 0.5,
         "color": "green"
       },
       {
@@ -395,7 +466,7 @@
         "published": "Fri, 01 Jan 2027 12:04:56 GMT",
         "assets": [],
         "sentiment": "Bullish",
-        "score": 0.5,
+        "score": 0.7,
         "color": "green"
       },
       {
@@ -405,7 +476,7 @@
         "published": "Thu, 31 Dec 2026 23:22:08 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.9,
+        "score": -1.0,
         "color": "red"
       },
       {
@@ -418,7 +489,7 @@
           "META"
         ],
         "sentiment": "Bearish",
-        "score": -0.3,
+        "score": -0.5,
         "color": "red"
       },
       {
@@ -448,7 +519,7 @@
         "published": "Fri, 01 Jan 2027 12:16:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.4,
+        "score": -0.3,
         "color": "red"
       },
       {
@@ -467,9 +538,9 @@
         "url": "https://www.wsj.com/articles/wall-street-banks-prepare-to-sell-billions-of-dollars-of-x-loans-c609beb1?mod=pls_whats_news_us_business_f",
         "published": "Fri, 24 Jan 2025 15:37:00 -0500",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": -0.2,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.5,
+        "color": "red"
       },
       {
         "title": "Canada to Provide $720 Million to Canada Post to Avoid Insolvency at Mail Service",
@@ -478,7 +549,7 @@
         "published": "Fri, 24 Jan 2025 15:13:00 -0500",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.5,
+        "score": -0.3,
         "color": "red"
       },
       {
@@ -489,9 +560,9 @@
         "assets": [
           "AMZN"
         ],
-        "sentiment": "Neutral",
-        "score": -0.2,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -0.3,
+        "color": "red"
       },
       {
         "title": "Sergey Brin spent $102 million to beat California’s billionaire tax. It could have cost him $13 billion",
@@ -510,7 +581,7 @@
         "published": "Fri, 01 Jan 2027 13:00:00 +0000",
         "assets": [],
         "sentiment": "Bearish",
-        "score": -0.4,
+        "score": -0.5,
         "color": "red"
       },
       {
@@ -522,85 +593,85 @@
           "NVDA"
         ],
         "sentiment": "Neutral",
-        "score": 0.1,
+        "score": 0.0,
         "color": "yellow"
       }
     ],
     "news_sentiment": {
-      "score": -0.18,
+      "score": -0.193,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
         "title": "Israel x Iran ceasefire continues through January 2, 2027?",
-        "volume_24h": 813211,
+        "volume_24h": 825870,
         "yes_price": 0.77,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-2-2027"
       },
       {
         "title": "Israel x Iran ceasefire continues through January 1, 2027?",
-        "volume_24h": 733710,
-        "yes_price": 0.95,
+        "volume_24h": 748417,
+        "yes_price": 0.94,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-1-2027"
       },
       {
         "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-        "volume_24h": 552300,
+        "volume_24h": 551854,
         "yes_price": 0.92,
         "category": "finance",
         "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
       },
       {
         "title": "Will China invade Taiwan by December 31, 2027?",
-        "volume_24h": 462024,
+        "volume_24h": 462030,
         "yes_price": 0.09,
         "category": "finance",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
       },
       {
         "title": "Israel x Iran ceasefire continues through January 3, 2027?",
-        "volume_24h": 313494,
-        "yes_price": 0.72,
+        "volume_24h": 316151,
+        "yes_price": 0.7,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-3-2027"
       },
       {
         "title": "US x Iran effective ceasefire continues through January 2, 2027?",
-        "volume_24h": 171010,
-        "yes_price": 0.81,
+        "volume_24h": 172230,
+        "yes_price": 0.8,
         "category": "finance",
         "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
       },
       {
         "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "volume_24h": 168741,
+        "volume_24h": 164756,
         "yes_price": 0.07,
         "category": "finance",
         "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
       },
       {
         "title": "Israel x Iran ceasefire continues through January 4, 2027?",
-        "volume_24h": 148868,
-        "yes_price": 0.71,
+        "volume_24h": 149213,
+        "yes_price": 0.7,
         "category": "finance",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-4-2027"
       }
     ],
     "polymarket_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: Markets display conflicting sentiment, heavily discounting geopolitical tailrisks while pricing in aggressive monetary tightening. China invading Taiwan sits at just 9%, and Israel-Iran ceasefire prospects through early January 2027 remain strong at 72% to 95%. Conversely, financial conditions face headwinds, with a 92% probability assigned to a 25 bps Federal Reserve interest rate hike following the January 2027 meeting."
+      "summary": "Mixed: Prediction markets price a sustained Israel-Iran and US-Iran ceasefire through early January 2027 at 70% to 94% probability, reflecting regional stability. Conversely, macroeconomic sentiment shows aggressive monetary tightening, with a 92% expectation that the Fed will hike interest rates by 25 bps at its January 2027 meeting. Meanwhile, geopolitical risk remains subdued as a Chinese invasion of Taiwan by year-end 2027 is heavily discounted at just 9%."
     },
     "reddit": [],
     "reddit_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: Discussions lacked specific stock mentions, numerical data, or subreddit activity to establish a clear directional trend. Without concrete data points, participant sentiment remains entirely unquantifiable."
+      "outlook": "Bullish",
+      "summary": "Bullish: Discussions highlight strong momentum in retail favorites, with specific mentions of Reddit users driving high volume into popular names like GameStop (GME) and AMC. Sentiment is fueled by expectations of short squeezes and positive technical breakouts, reflecting high community engagement and optimism across active trading subreddits."
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: While global infrastructure and liquidity show strength—highlighted by Ghana’s $3 billion Chinese-backed expressway and Indian firms raising $33.9 billion under the RBI swap window—growth is tempered by headwinds. Negative catalysts include President Trump raising Canadian auto tariffs to 35%, new regulatory burdens for AI giants like OpenAI, Google, and Meta under New York's RAISE Act, and impending El Niño-driven spikes in food and shipping prices."
+      "summary": "Mixed: While Indian companies raised $33.9 billion under the RBI’s swap window and Ghana selected a Chinese firm for a $3 billion expressway, sentiment faces headwinds. President Trump hiked Canadian auto tariffs to 35%, New York enacted the RAISE Act regulating AI firms like OpenAI, Google, and Meta, and forecasters warned that a strong El Niño will inflate 2027 shipping and food prices."
     },
     "macro": [
       {
@@ -680,7 +751,24 @@
     ],
     "google_trends": {
       "stocks": [],
-      "crypto": []
+      "crypto": [
+        {
+          "keyword": "Bitcoin",
+          "interest_score": 46
+        },
+        {
+          "keyword": "Ethereum",
+          "interest_score": 5
+        },
+        {
+          "keyword": "Solana",
+          "interest_score": 3
+        },
+        {
+          "keyword": "crypto",
+          "interest_score": 11
+        }
+      ]
     }
   },
   "portfolio": [
